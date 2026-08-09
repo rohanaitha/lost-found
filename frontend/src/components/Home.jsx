@@ -20,7 +20,7 @@ function Home() {
           `${BACKEND_URL}/reports?page=${page}&limit=6`,
           {
             headers: { Authorization: `Bearer ${token}` },
-          }
+          },
         );
         // response shape: { data, total, page, totalPages, perPage }
         setPosts(res.data.data || []);
@@ -121,7 +121,7 @@ function Home() {
         <ShoppingCart size={28} />
       </button>
       {/* ✅ Footer */}
-      
+
       <footer className="mt-20 bg-gradient-to-b from-[#fafafa] to-[#e9edf3] border-t border-gray-300 py-12">
         <div className="max-w-6xl mx-auto px-6 text-center">
           {/* Logo & Title */}

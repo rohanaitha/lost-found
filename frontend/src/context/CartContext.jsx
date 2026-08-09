@@ -23,17 +23,19 @@ export function CartProvider({ children }) {
 
   const addToCart = (product, qty = 1) => {
     setCart((c) => {
-      const exists = c.find((it) => it.id === product.id);
+      const exists = c.find((it) => it.id === product._id);
       if (exists)
         return c.map((it) =>
-          it.id === product.id ? { ...it, qty: (it.qty || 1) + qty } : it
+          it.id === product._id ? { ...it, qty: (it.qty || 1) + qty } : it
         );
       return [
         ...c,
         {
-          id: product.id,
+          id: product._id,
           title: product.title,
-          price: product.salePrice ?? product.price,
+          image: product.images?.[0],
+          price: product.price?.sellingPrice,
+          currency: product.price?.currency,
           qty,
         },
       ];

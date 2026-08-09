@@ -10,9 +10,18 @@ export default function Cart() {
       <div className="space-y-2 max-h-64 overflow-auto">
         {cart.map((it, idx) => (
           <div key={idx} className="flex items-center justify-between">
-            <div>
-              <div className="font-medium">{it.title}</div>
-              <div className="text-sm text-gray-300">Qty: {it.qty ?? 1}</div>
+            <div className="flex items-center gap-2">
+              {it.image && (
+                <img
+                  src={it.image}
+                  alt={it.title}
+                  className="w-10 h-10 object-cover rounded"
+                />
+              )}
+              <div>
+                <div className="font-medium">{it.title}</div>
+                <div className="text-sm text-gray-300">Qty: {it.qty ?? 1}</div>
+              </div>
             </div>
             <div className="flex items-center gap-2">
               <input
@@ -23,7 +32,7 @@ export default function Cart() {
                 className="w-16 p-1 rounded bg-black/70 text-white"
               />
               <div className="font-bold">
-                ${((it.price ?? 0) * (it.qty ?? 1)).toFixed(2)}
+                ₹{((it.price ?? 0) * (it.qty ?? 1)).toFixed(2)}
               </div>
               <button
                 onClick={() => removeFromCart(it.id)}
@@ -37,7 +46,7 @@ export default function Cart() {
       </div>
 
       <div className="mt-4 flex items-center justify-between">
-        <div className="font-bold">Total: ${total.toFixed(2)}</div>
+        <div className="font-bold">Total: ₹{total.toFixed(2)}</div>
         <div className="flex items-center gap-2">
           <button
             onClick={clearCart}
