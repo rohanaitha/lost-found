@@ -35,6 +35,18 @@ const random = (min, max) => min + Math.random() * (max - min);
 const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 const jitter = (v, range, min = 3, max = 97) => clamp(v + random(-range, range), min, max);
 
+// Fixed slot offsets around a cluster center so a city and an item never
+// land close enough to collide — small random jitter is added on top for
+// variety, but the base separation is guaranteed, not left to chance.
+const CITY_SLOTS = [
+  { dx: -6, dy: -5 },
+  { dx: 6, dy: 5 },
+];
+const ITEM_SLOTS = [
+  { dx: 6, dy: -6 },
+  { dx: -6, dy: 6 },
+];
+
 function shuffle(arr) {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
@@ -66,11 +78,12 @@ function buildNetwork(compact) {
 
     for (let i = 0; i < citiesInCluster; i++) {
       const key = `city-${ci}-${i}`;
+      const slot = CITY_SLOTS[i % CITY_SLOTS.length];
       cities.push({
         key,
         label: cityNames[cityIdx % cityNames.length],
-        x: jitter(cluster.cx, 8),
-        y: jitter(cluster.cy, 8),
+        x: jitter(cluster.cx + slot.dx, 1.5),
+        y: jitter(cluster.cy + slot.dy, 1.5),
         baseline: 0.1 + Math.random() * 0.14,
         floatDelay: random(0, 3),
       });
@@ -80,11 +93,12 @@ function buildNetwork(compact) {
 
     for (let i = 0; i < itemsInCluster; i++) {
       const key = `item-${ci}-${i}`;
+      const slot = ITEM_SLOTS[i % ITEM_SLOTS.length];
       items.push({
         key,
         Icon: icons[itemIdx % icons.length],
-        x: jitter(cluster.cx, 10),
-        y: jitter(cluster.cy, 10),
+        x: jitter(cluster.cx + slot.dx, 1.5),
+        y: jitter(cluster.cy + slot.dy, 1.5),
         depth: 0.3 + Math.random() * 0.5,
         floatDelay: random(0, 3),
       });

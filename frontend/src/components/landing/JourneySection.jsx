@@ -41,9 +41,13 @@ export default function JourneySection() {
   const converge = key === "MATCHED";
   const returned = key === "RETURNED";
 
-  const restOffset = compact ? 62 : 104;
+  // MatchCard renders at 112px wide below the sm breakpoint and 224px wide
+  // at/above it — offsets are sized off that real rendered width (not a
+  // guess) so the two cards never touch or clip their text when converged.
+  const restOffset = compact ? 78 : 130;
   const hiddenOffset = restOffset + (compact ? 60 : 90);
-  const convergeOffset = compact ? 28 : 44;
+  const convergeOffset = compact ? 64 : 122;
+  const beamWidth = compact ? 16 : 22;
 
   const lostX = converge ? -convergeOffset : lostIn ? -restOffset : -hiddenOffset;
   const foundX = converge ? convergeOffset : foundIn ? restOffset : hiddenOffset;
@@ -53,6 +57,7 @@ export default function JourneySection() {
   return (
     <section
       ref={ref}
+      data-journey-stage={key}
       className="relative flex min-h-[46vh] w-full flex-col items-center justify-center overflow-hidden px-6 py-16"
     >
       <div
@@ -122,7 +127,7 @@ export default function JourneySection() {
 
           <motion.div
             className="absolute h-px origin-center bg-gradient-to-r from-transparent via-violet-400/80 to-transparent"
-            style={{ width: convergeOffset * 3 }}
+            style={{ width: beamWidth }}
             animate={{ scaleX: converge ? 1 : 0, opacity: converge ? 1 : 0 }}
             transition={{ duration: 0.5, ease: "easeOut" }}
           >
