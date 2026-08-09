@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import usePrefersReducedMotion from "./useReducedMotion";
 import MatchCard from "./MatchCard";
+import NetworkBackdrop from "./NetworkBackdrop";
 
 // Choreographed, time-based phases — the section tells the story
 // automatically, dwells on the match result, then loops back to the
@@ -350,6 +351,12 @@ export default function LostFoundNetwork() {
         style={{ perspective: 1400 }}
       >
         <div className="relative h-full w-full" style={{ transformStyle: "preserve-3d" }}>
+          <NetworkBackdrop
+            compact={compact}
+            reduced={reduced}
+            calm={name === "buttons" || name === "settled"}
+          />
+
           {/* Buttons — always present, always clickable, shrink to become
               the network's two origin points during the story. */}
           <div

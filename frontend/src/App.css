@@ -14,3 +14,12 @@
 .slow-animation {
   --animate-duration: 5s; /* change to any time like 2s, 3s, 5s */
 }
+@keyframes lf-star-twinkle {
+  0%,
+  100% {
+    opacity: var(--lf-star-min, 0.15);
+  }
+  50% {
+    opacity: var(--lf-star-max, 0.85);
+  }
+}

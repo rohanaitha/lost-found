@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
 import axios from "axios";
 import BACKEND_URL from "../config";
-import LoginScene from "./auth/LoginScene";
+import GalaxyScene from "./auth/GalaxyScene";
 import usePrefersReducedMotion from "./landing/useReducedMotion";
 
 function SignIn() {
@@ -12,7 +12,6 @@ function SignIn() {
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
-  const [focusZone, setFocusZone] = useState(null); // "primary" | "secondary" | null
 
   const [alertMsg, setAlertMsg] = useState("");
   const [alertType, setAlertType] = useState(""); // success | error
@@ -55,6 +54,9 @@ function SignIn() {
 
   return (
     <div className="relative min-h-screen w-full overflow-x-hidden bg-[#08080b] text-white">
+      {/* galaxy backdrop — one shared fixed layer behind the entire page */}
+      <GalaxyScene reduced={reduced} success={success} />
+
       {/* film-grain texture, matching the landing page surface */}
       <div
         className="pointer-events-none fixed inset-0 z-0 opacity-[0.03] mix-blend-overlay"
@@ -108,7 +110,6 @@ function SignIn() {
       <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 pb-16 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-10 lg:pb-0 lg:pt-4 lg:min-h-[calc(100vh-104px)]">
         {/* LEFT — story + cinematic network (desktop only) */}
         <div className="relative hidden lg:flex lg:h-full lg:min-h-[560px] lg:flex-col lg:justify-center">
-          <LoginScene reduced={reduced} focusZone={focusZone} success={success} />
           <div className="relative z-10 max-w-md">
             <span className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.03] px-4 py-1.5 text-xs font-medium tracking-wide text-violet-300">
               A LIVING NETWORK FOR LOST &amp; FOUND
@@ -156,8 +157,6 @@ function SignIn() {
                   placeholder="Your username"
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
-                  onFocus={() => setFocusZone("primary")}
-                  onBlur={() => setFocusZone(null)}
                   required
                   className="w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-white placeholder-gray-600 outline-none transition focus:border-violet-400/40 focus:bg-white/[0.05]"
                 />
@@ -172,8 +171,6 @@ function SignIn() {
                   placeholder="••••••••"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  onFocus={() => setFocusZone("secondary")}
-                  onBlur={() => setFocusZone(null)}
                   required
                   className="w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-white placeholder-gray-600 outline-none transition focus:border-violet-400/40 focus:bg-white/[0.05]"
                 />
@@ -210,11 +207,6 @@ function SignIn() {
             </p>
           </motion.div>
         </div>
-      </div>
-
-      {/* mobile-only ambient network strip, below the form */}
-      <div className="relative h-48 lg:hidden">
-        <LoginScene compact reduced={reduced} focusZone={focusZone} success={success} />
       </div>
     </div>
   );
