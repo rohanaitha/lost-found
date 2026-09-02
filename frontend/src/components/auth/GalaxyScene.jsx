@@ -3,6 +3,7 @@ import {
   motion,
   AnimatePresence,
   animate,
+  motionValue,
   useMotionValue,
   useSpring,
   useTransform,
@@ -47,13 +48,16 @@ const CITY_POOL = [
   "Ahmedabad",
 ];
 
-const HEADING_BOX = { x0: 2, x1: 46, y0: 18, y1: 84 };
+// Best-guess boxes used only until the real heading/panel are measured.
+const HEADING_FALLBACK = { x0: 2, x1: 46, y0: 18, y1: 84 };
+const PANEL_FALLBACK = { x0: 54, x1: 92, y0: 12, y1: 88 };
 
 /* =========================================================
    HELPERS
 ========================================================= */
 
 const random = (min, max) => min + Math.random() * (max - min);
+const round2 = (v) => Math.round(v * 2) / 2;
 
 function shuffle(arr) {
   const a = [...arr];
@@ -108,115 +112,202 @@ function segmentIntersectsBox(x1, y1, x2, y2, box) {
   );
 }
 
-function randomOutsideHeading(tries = 20) {
-  for (let i = 0; i < tries; i++) {
-    const x = random(4, 96);
-    const y = random(6, 94);
-    if (!pointInBox(x, y, HEADING_BOX)) return { x, y };
-  }
-  return { x: random(58, 94), y: random(10, 90) };
+function segmentClearsBoxes(x1, y1, x2, y2, avoidBoxes) {
+  return !avoidBoxes.some((box) => segmentIntersectsBox(x1, y1, x2, y2, box));
 }
 
-function nearestItemKey(point, items, orbitalById, avoidBox) {
+function randomInZoneAvoiding(zone, avoidBoxes, tries = 25) {
+  for (let i = 0; i < tries; i++) {
+    const x = random(zone.x0, zone.x1);
+    const y = random(zone.y0, zone.y1);
+    if (!avoidBoxes.some((b) => pointInBox(x, y, b))) return { x, y };
+  }
+  return { x: (zone.x0 + zone.x1) / 2, y: (zone.y0 + zone.y1) / 2 };
+}
+
+function nearestItemKey(point, items, orbitalById, avoidBoxes) {
   const ranked = items
     .map((it) => {
       const p = orbitPoint(orbitalById[it.orbital], it.phase);
       return { key: it.key, d: Math.hypot(p.x - point.x, p.y - point.y), p };
     })
     .sort((a, b) => a.d - b.d);
-  if (avoidBox) {
-    const safe = ranked.find(
-      (r) => !segmentIntersectsBox(r.p.x, r.p.y, point.x, point.y, avoidBox),
-    );
+  if (avoidBoxes && avoidBoxes.length) {
+    const safe = ranked.find((r) => segmentClearsBoxes(r.p.x, r.p.y, point.x, point.y, avoidBoxes));
     if (safe) return safe.key;
   }
   return ranked[0].key;
 }
 
 /* =========================================================
-   SCENE GENERATION
+   MEASURING THE LOGIN CARD / HEADING
+   The network is composed AROUND these real, live rectangles —
+   not a guess — so it adapts if the card ever changes size.
 ========================================================= */
 
-function buildDesktopScene() {
-  const orbitalCount = 6;
-  const orbitals = Array.from({ length: orbitalCount }, (_, i) => {
-    const { x, y } = randomOutsideHeading();
-    return {
-      id: `o${i}`,
-      cx: x,
-      cy: y,
-      rx: 7 + Math.random() * 12,
-      ry: 3.5 + Math.random() * 5.5,
-      rotate: -30 + Math.random() * 60,
-      depth: 0.3 + Math.random() * 0.7,
-      duration: 95 + Math.random() * 95,
+function usePercentBox(ref, padding, fallback) {
+  const [box, setBox] = useState(fallback);
+
+  useEffect(() => {
+    if (!ref) return undefined;
+
+    const measure = () => {
+      const el = ref.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const next = {
+        x0: round2(Math.max(0, (rect.left / vw) * 100 - padding)),
+        x1: round2(Math.min(100, (rect.right / vw) * 100 + padding)),
+        y0: round2(Math.max(0, (rect.top / vh) * 100 - padding)),
+        y1: round2(Math.min(100, (rect.bottom / vh) * 100 + padding)),
+      };
+      setBox((prev) =>
+        prev && prev.x0 === next.x0 && prev.x1 === next.x1 && prev.y0 === next.y0 && prev.y1 === next.y1
+          ? prev
+          : next,
+      );
     };
-  });
-  const orbitalById = Object.fromEntries(orbitals.map((o) => [o.id, o]));
 
-  const icons = shuffle(ITEMS_POOL);
-  const itemCount = 7;
-  const items = Array.from({ length: itemCount }, (_, i) => ({
-    key: `item-${i}`,
-    ...icons[i % icons.length],
-    orbital: orbitals[i % orbitals.length].id,
-    phase: Math.random() * 360,
-    depth: 0.25 + Math.random() * 0.75,
-  }));
-
-  const cityNames = shuffle(CITY_POOL).slice(0, 7);
-  const locations = cityNames.map((label, i) => {
-    const { x, y } = randomOutsideHeading();
-    return {
-      key: `city-${i}`,
-      label,
-      x,
-      y,
-      depth: 0.25 + Math.random() * 0.5,
-      baseline: Math.random() < 0.4 ? 0.06 + Math.random() * 0.08 : 0,
+    measure();
+    let t;
+    const onResize = () => {
+      clearTimeout(t);
+      t = setTimeout(measure, 150);
     };
-  });
+    window.addEventListener("resize", onResize);
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(onResize) : null;
+    if (ref.current && ro) ro.observe(ref.current);
 
-  const connections = locations.map((loc) => ({
-    from: nearestItemKey(loc, items, orbitalById, HEADING_BOX),
-    to: loc.key,
-  }));
+    return () => {
+      window.removeEventListener("resize", onResize);
+      clearTimeout(t);
+      ro?.disconnect();
+    };
+  }, [ref, padding]);
 
-  for (let i = 0; i < 2; i++) {
-    const a = items[Math.floor(Math.random() * items.length)];
-    const b = items[Math.floor(Math.random() * items.length)];
-    if (a.key === b.key) continue;
-    const pa = orbitPoint(orbitalById[a.orbital], a.phase);
-    const pb = orbitPoint(orbitalById[b.orbital], b.phase);
-    if (segmentIntersectsBox(pa.x, pa.y, pb.x, pb.y, HEADING_BOX)) continue;
-    connections.push({ from: a.key, to: b.key, kind: "item-item" });
-  }
-
-  return { orbitals, items, locations, connections };
+  return box;
 }
 
-function buildCompactScene() {
+/* =========================================================
+   SCENE GENERATION — a halo of activity around the login card
+========================================================= */
+
+// y0/y1 of 9/91 keep clear of the fixed navbar row (logo top-left, "Create
+// account" button top-right) which the halo zones otherwise don't know about.
+function computeHaloZones(panelBox) {
+  const pad = 2.5;
+  return {
+    top: { x0: 10, x1: 90, y0: 9, y1: panelBox.y0 - pad },
+    bottom: { x0: 3, x1: 97, y0: panelBox.y1 + pad, y1: 91 },
+    left: { x0: 3, x1: panelBox.x0 - pad, y0: 9, y1: 91 },
+    right: { x0: panelBox.x1 + pad, x1: 97, y0: 9, y1: 91 },
+  };
+}
+
+const ZONE_PLAN = {
+  top: { items: 2, cities: 3, orbitals: 1 },
+  left: { items: 3, cities: 3, orbitals: 2 },
+  right: { items: 3, cities: 3, orbitals: 2 },
+  bottom: { items: 2, cities: 2, orbitals: 1 },
+};
+
+function buildDesktopScene(headingBox, panelBox) {
+  const avoidBoxes = [headingBox, panelBox];
+  const zonesRaw = computeHaloZones(panelBox);
+  const MIN_SIZE = 8;
+  const zoneNames = Object.keys(zonesRaw).filter((name) => {
+    const z = zonesRaw[name];
+    return z.x1 - z.x0 >= MIN_SIZE && z.y1 - z.y0 >= MIN_SIZE;
+  });
+  const usableZones = zoneNames.length ? zoneNames : ["top", "bottom"];
+
+  const orbitals = [];
+  const items = [];
+  const cities = [];
+  const icons = shuffle(ITEMS_POOL);
+  const cityNames = shuffle(CITY_POOL);
+  let iconIdx = 0;
+  let cityIdx = 0;
+  let orbIdx = 0;
+
+  usableZones.forEach((zoneName) => {
+    const zone = zonesRaw[zoneName];
+    const plan = ZONE_PLAN[zoneName];
+
+    const zoneOrbitals = [];
+    for (let o = 0; o < plan.orbitals; o++) {
+      const { x, y } = randomInZoneAvoiding(zone, avoidBoxes);
+      const orbital = {
+        id: `o${orbIdx++}`,
+        cx: x,
+        cy: y,
+        rx: 6 + Math.random() * 8,
+        ry: 3 + Math.random() * 4,
+        rotate: -30 + Math.random() * 60,
+        depth: 0.3 + Math.random() * 0.7,
+        duration: 95 + Math.random() * 95,
+      };
+      orbitals.push(orbital);
+      zoneOrbitals.push(orbital);
+    }
+
+    for (let i = 0; i < plan.items; i++) {
+      items.push({
+        key: `item-${zoneName}-${i}`,
+        ...icons[iconIdx % icons.length],
+        zone: zoneName,
+        orbital: zoneOrbitals[i % zoneOrbitals.length].id,
+        phase: Math.random() * 360,
+        depth: 0.25 + Math.random() * 0.75,
+      });
+      iconIdx++;
+    }
+
+    for (let i = 0; i < plan.cities; i++) {
+      const { x, y } = randomInZoneAvoiding(zone, avoidBoxes);
+      cities.push({
+        key: `city-${zoneName}-${i}`,
+        label: cityNames[cityIdx % cityNames.length],
+        zone: zoneName,
+        x,
+        y,
+        depth: 0.25 + Math.random() * 0.5,
+        baseline: 0.16 + Math.random() * 0.16,
+      });
+      cityIdx++;
+    }
+  });
+
+  const orbitalById = Object.fromEntries(orbitals.map((o) => [o.id, o]));
+
+  const connections = [];
+  usableZones.forEach((zoneName) => {
+    const zoneCities = cities.filter((c) => c.zone === zoneName);
+    const zoneItems = items.filter((it) => it.zone === zoneName);
+    zoneCities.forEach((loc) => {
+      const pool = zoneItems.length ? zoneItems : items;
+      connections.push({ from: nearestItemKey(loc, pool, orbitalById, avoidBoxes), to: loc.key });
+    });
+    if (zoneItems.length > 1 && Math.random() < 0.65) {
+      const [a, b] = shuffle(zoneItems).slice(0, 2);
+      const pa = orbitPoint(orbitalById[a.orbital], a.phase);
+      const pb = orbitPoint(orbitalById[b.orbital], b.phase);
+      if (segmentClearsBoxes(pa.x, pa.y, pb.x, pb.y, avoidBoxes)) {
+        connections.push({ from: a.key, to: b.key, kind: "item-item" });
+      }
+    }
+  });
+
+  return { orbitals, items, locations: cities, connections };
+}
+
+function buildCompactScene(panelBox) {
   const orbitals = [
-    {
-      id: "c0",
-      cx: 97,
-      cy: 50,
-      rx: 2.2,
-      ry: 34 + Math.random() * 10,
-      rotate: 0,
-      depth: 0.6,
-      duration: 130,
-    },
-    {
-      id: "c1",
-      cx: 3,
-      cy: 50,
-      rx: 2.2,
-      ry: 30 + Math.random() * 10,
-      rotate: 0,
-      depth: 0.5,
-      duration: 150,
-    },
+    { id: "c0", cx: 97, cy: 50, rx: 2.2, ry: 34 + Math.random() * 10, rotate: 0, depth: 0.6, duration: 130 },
+    { id: "c1", cx: 3, cy: 50, rx: 2.2, ry: 30 + Math.random() * 10, rotate: 0, depth: 0.5, duration: 150 },
   ];
 
   const icons = shuffle(ITEMS_POOL);
@@ -228,16 +319,22 @@ function buildCompactScene() {
     depth: 0.4 + Math.random() * 0.6,
   }));
 
-  const cityNames = shuffle(CITY_POOL).slice(0, 3);
+  const cityNames = shuffle(CITY_POOL).slice(0, 5);
   const locations = cityNames.map((label, i) => {
     const orbital = orbitals[i % 2];
+    let y = 12 + Math.random() * 76;
+    // margin columns already sit outside the card horizontally; this just
+    // keeps a city from landing at the exact same height as the card top/bottom seam
+    if (panelBox && y > panelBox.y0 - 4 && y < panelBox.y1 + 4) {
+      y = y < (panelBox.y0 + panelBox.y1) / 2 ? Math.max(8, panelBox.y0 - 6) : Math.min(92, panelBox.y1 + 6);
+    }
     return {
       key: `city-${i}`,
       label,
       x: orbital.cx,
-      y: 12 + Math.random() * 76,
+      y,
       depth: 0.3 + Math.random() * 0.4,
-      baseline: Math.random() < 0.3 ? 0.08 : 0,
+      baseline: 0.14 + Math.random() * 0.14,
       orbital: orbital.id,
     };
   });
@@ -251,12 +348,75 @@ function buildCompactScene() {
   return { orbitals, items, locations, connections };
 }
 
-function buildScene(compact) {
-  return compact ? buildCompactScene() : buildDesktopScene();
+function buildScene(compact, headingBox, panelBox) {
+  return compact ? buildCompactScene(panelBox) : buildDesktopScene(headingBox, panelBox);
 }
 
 /* =========================================================
-   METEORS
+   CURVED CONNECTIONS — bow around the card instead of cutting
+   straight through it
+========================================================= */
+
+function sampleQuadratic(a, cx, cy, b, steps) {
+  const pts = [];
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    const mt = 1 - t;
+    pts.push({
+      x: mt * mt * a.x + 2 * mt * t * cx + t * t * b.x,
+      y: mt * mt * a.y + 2 * mt * t * cy + t * t * b.y,
+    });
+  }
+  return pts;
+}
+
+function curveClearsBoxes(a, cx, cy, b, avoidBoxes) {
+  const pts = sampleQuadratic(a, cx, cy, b, 8);
+  for (let i = 1; i < pts.length; i++) {
+    if (!segmentClearsBoxes(pts[i - 1].x, pts[i - 1].y, pts[i].x, pts[i].y, avoidBoxes)) return false;
+  }
+  return true;
+}
+
+function buildCurve(a, b, avoidBoxes, awayFrom) {
+  const dx = b.x - a.x;
+  const dy = b.y - a.y;
+  const len = Math.hypot(dx, dy) || 1;
+  const px = -dy / len;
+  const py = dx / len;
+  const mx = (a.x + b.x) / 2;
+  const my = (a.y + b.y) / 2;
+  const blocked = !segmentClearsBoxes(a.x, a.y, b.x, b.y, avoidBoxes);
+
+  // Bow consistently away from the login card — every arc reads like an
+  // open "C" (or its mirror) wrapping around the card, rather than each
+  // connection picking an arbitrary, inconsistent side.
+  let sign = 1;
+  if (awayFrom) {
+    const outX = mx - awayFrom.x;
+    const outY = my - awayFrom.y;
+    sign = px * outX + py * outY >= 0 ? 1 : -1;
+  }
+
+  const baseBow = Math.min(18, Math.max(7, len * 0.34));
+  const bigBow = Math.min(38, Math.max(16, len * 0.6));
+  const candidates = [sign * baseBow, -sign * baseBow, sign * bigBow, -sign * bigBow];
+
+  for (const bow of candidates) {
+    const cx = mx + px * bow;
+    const cy = my + py * bow;
+    if (!blocked || curveClearsBoxes(a, cx, cy, b, avoidBoxes)) {
+      return { cx, cy, points: sampleQuadratic(a, cx, cy, b, 10) };
+    }
+  }
+  const bow = candidates[0];
+  const cx = mx + px * bow;
+  const cy = my + py * bow;
+  return { cx, cy, points: sampleQuadratic(a, cx, cy, b, 10) };
+}
+
+/* =========================================================
+   METEORS — prefer trajectories that stay clear of the card
 ========================================================= */
 
 const METEOR_TINTS = {
@@ -268,13 +428,28 @@ const METEOR_TINTS = {
 };
 const METEOR_TINT_NAMES = Object.keys(METEOR_TINTS);
 
-function buildMeteors(count) {
+function pathMostlyClearsBox(x1, y1, x2, y2, box, steps = 6) {
+  let inside = 0;
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    if (pointInBox(x1 + (x2 - x1) * t, y1 + (y2 - y1) * t, box)) inside++;
+  }
+  return inside / (steps + 1) < 0.3;
+}
+
+function buildMeteors(count, panelBox) {
   return Array.from({ length: count }, (_, i) => {
     const trBl = i % 2 === 0;
-    const x1 = trBl ? 60 + Math.random() * 36 : Math.random() * 32;
-    const y1 = Math.random() * 16;
-    const x2 = trBl ? Math.random() * 32 : 60 + Math.random() * 36;
-    const y2 = 80 + Math.random() * 20;
+    let x1, y1, x2, y2;
+    let attempts = 0;
+    do {
+      x1 = trBl ? 60 + Math.random() * 36 : Math.random() * 32;
+      y1 = Math.random() * 16;
+      x2 = trBl ? Math.random() * 32 : 60 + Math.random() * 36;
+      y2 = 78 + Math.random() * 22;
+      attempts++;
+    } while (panelBox && !pathMostlyClearsBox(x1, y1, x2, y2, panelBox) && attempts < 6);
+
     const subtle = Math.random() < 0.5;
     return {
       id: i,
@@ -283,9 +458,9 @@ function buildMeteors(count) {
       x2,
       y2,
       length: 20 + Math.random() * 24,
-      duration: 3 + Math.random() * 2.6,
-      delay: 1 + i * 1.6 + Math.random() * 2.2,
-      gap: 6 + Math.random() * 9,
+      duration: 2.6 + Math.random() * 2.2,
+      delay: 0.5 + i * 0.9 + Math.random() * 1.3,
+      gap: 2 + Math.random() * 4,
       peak: subtle ? 0.3 + Math.random() * 0.15 : 0.68 + Math.random() * 0.2,
       tint: METEOR_TINT_NAMES[i % METEOR_TINT_NAMES.length],
     };
@@ -327,13 +502,27 @@ function Meteor({ meteor }) {
 ========================================================= */
 
 function useOrbitalAngles(orbitals, reduced) {
-  const values = orbitals.map(() => useMotionValue(random(0, 360)));
+  // orbitals.length can change when the measured panel/heading box updates
+  // mid-lifetime (not just on the compact/desktop remount), so the motion
+  // values are created imperatively via motionValue() instead of the
+  // useMotionValue() hook — calling a hook a variable number of times per
+  // render would violate the rules of hooks.
+  const mapRef = useRef(new Map());
+
+  const known = mapRef.current;
+  orbitals.forEach((o) => {
+    if (!known.has(o.id)) known.set(o.id, motionValue(random(0, 360)));
+  });
+  Array.from(known.keys()).forEach((id) => {
+    if (!orbitals.some((o) => o.id === id)) known.delete(id);
+  });
 
   useEffect(() => {
     if (reduced) return undefined;
-    const controls = orbitals.map((orbital, i) => {
-      const start = values[i].get();
-      return animate(values[i], [start, start + 360], {
+    const controls = orbitals.map((orbital) => {
+      const mv = known.get(orbital.id);
+      const start = mv.get();
+      return animate(mv, [start, start + 360], {
         duration: orbital.duration,
         repeat: Infinity,
         ease: "linear",
@@ -344,7 +533,7 @@ function useOrbitalAngles(orbitals, reduced) {
   }, [reduced, orbitals]);
 
   return useMemo(
-    () => Object.fromEntries(orbitals.map((o, i) => [o.id, values[i]])),
+    () => Object.fromEntries(orbitals.map((o) => [o.id, known.get(o.id)])),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [orbitals],
   );
@@ -678,11 +867,21 @@ function LocationNode({ location, springX, springY, reduced, active, compact, in
 }
 
 /* =========================================================
-   STORY OVERLAY — the line drawing in, the spark, the match label
+   STORY OVERLAY — the curve drawing in, the spark, the match label
 ========================================================= */
 
-function StoryOverlay({ story, compact }) {
-  if (!story) return null;
+function StoryOverlay({ story, compact, avoidBoxes }) {
+  const panelBox = avoidBoxes[avoidBoxes.length - 1];
+  const awayFrom = useMemo(
+    () => ({ x: (panelBox.x0 + panelBox.x1) / 2, y: (panelBox.y0 + panelBox.y1) / 2 }),
+    [panelBox],
+  );
+  const curve = useMemo(() => {
+    if (!story) return null;
+    return buildCurve(story.startPoint, story.endPoint, avoidBoxes, awayFrom);
+  }, [story, avoidBoxes, awayFrom]);
+
+  if (!story || !curve) return null;
   const { phase, startPoint, endPoint } = story;
 
   const showLine = phase !== "detect";
@@ -690,8 +889,10 @@ function StoryOverlay({ story, compact }) {
   const showPulse = phase === "spark" || phase === "match";
   const showLabel = phase === "match" && !compact;
   const fading = phase === "settle";
-  const midX = (startPoint.x + endPoint.x) / 2;
-  const midY = (startPoint.y + endPoint.y) / 2;
+  const midPoint = curve.points[Math.floor(curve.points.length / 2)];
+
+  const pathD = `M ${startPoint.x} ${startPoint.y} Q ${curve.cx} ${curve.cy} ${endPoint.x} ${endPoint.y}`;
+  const sparkOpacity = curve.points.map((_, i) => (i === 0 || i === curve.points.length - 1 ? 0 : 1));
 
   return (
     <>
@@ -702,11 +903,9 @@ function StoryOverlay({ story, compact }) {
         style={{ zIndex: 9 }}
       >
         {showLine && (
-          <motion.line
-            x1={startPoint.x}
-            y1={startPoint.y}
-            x2={endPoint.x}
-            y2={endPoint.y}
+          <motion.path
+            d={pathD}
+            fill="none"
             stroke="rgba(216,224,255,0.85)"
             strokeWidth={1.4}
             vectorEffect="non-scaling-stroke"
@@ -724,11 +923,11 @@ function StoryOverlay({ story, compact }) {
             fill="#f5f6ff"
             initial={{ cx: startPoint.x, cy: startPoint.y, opacity: 0 }}
             animate={{
-              cx: [startPoint.x, endPoint.x],
-              cy: [startPoint.y, endPoint.y],
-              opacity: [0, 1, 1, 0],
+              cx: curve.points.map((p) => p.x),
+              cy: curve.points.map((p) => p.y),
+              opacity: sparkOpacity,
             }}
-            transition={{ duration: 0.7, ease: "easeInOut" }}
+            transition={{ duration: 0.7, ease: "linear" }}
           />
         )}
         {showPulse && (
@@ -750,7 +949,7 @@ function StoryOverlay({ story, compact }) {
         {showLabel && (
           <motion.div
             className="pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[9px] font-medium uppercase tracking-[0.25em] text-violet-200/80"
-            style={{ left: `${midX}%`, top: `${midY - 3}%`, zIndex: 10 }}
+            style={{ left: `${midPoint.x}%`, top: `${midPoint.y - 3}%`, zIndex: 10 }}
             initial={{ opacity: 0, y: 4 }}
             animate={{ opacity: 0.85, y: 0 }}
             exit={{ opacity: 0, y: -4 }}
@@ -791,9 +990,18 @@ function SuccessFlash({ success }) {
    SCENE BODY — everything that depends on the compact scene
 ========================================================= */
 
-function SceneBody({ compact, reduced, success, springX, springY }) {
-  const scene = useMemo(() => buildScene(compact), [compact]);
+function SceneBody({ compact, reduced, success, springX, springY, headingBox, panelBox }) {
+  const scene = useMemo(
+    () => buildScene(compact, headingBox, panelBox),
+    // headingBox/panelBox are stable references unless their measured
+    // values actually change, so this only rebuilds on a real resize.
+    [compact, headingBox, panelBox],
+  );
   const { orbitals, items, locations, connections } = scene;
+  const avoidBoxes = useMemo(
+    () => (compact ? [panelBox] : [headingBox, panelBox]),
+    [compact, headingBox, panelBox],
+  );
 
   const orbitalById = useMemo(() => Object.fromEntries(orbitals.map((o) => [o.id, o])), [orbitals]);
   const itemById = useMemo(() => Object.fromEntries(items.map((it) => [it.key, it])), [items]);
@@ -812,7 +1020,10 @@ function SceneBody({ compact, reduced, success, springX, springY }) {
     reduced,
     success,
   });
-  const meteors = useMemo(() => (reduced ? [] : buildMeteors(compact ? 5 : 9)), [reduced, compact]);
+  const meteors = useMemo(
+    () => (reduced ? [] : buildMeteors(compact ? 7 : 13, panelBox)),
+    [reduced, compact, panelBox],
+  );
 
   const [rippleKey, setRippleKey] = useState(null);
 
@@ -878,7 +1089,7 @@ function SceneBody({ compact, reduced, success, springX, springY }) {
           />
         ))}
 
-      {!success && <StoryOverlay story={story} compact={compact} />}
+      {!success && <StoryOverlay story={story} compact={compact} avoidBoxes={avoidBoxes} />}
     </>
   );
 }
@@ -904,8 +1115,10 @@ function useIsCompact() {
    MAIN COMPONENT
 ========================================================= */
 
-export default function GalaxyScene({ reduced = false, success = false }) {
+export default function GalaxyScene({ reduced = false, success = false, headingRef, panelRef }) {
   const compact = useIsCompact();
+  const headingBox = usePercentBox(headingRef, 2, HEADING_FALLBACK);
+  const panelBox = usePercentBox(panelRef, 3, PANEL_FALLBACK);
 
   const rawX = useMotionValue(0);
   const rawY = useMotionValue(0);
@@ -933,6 +1146,8 @@ export default function GalaxyScene({ reduced = false, success = false }) {
         success={success}
         springX={springX}
         springY={springY}
+        headingBox={headingBox}
+        panelBox={panelBox}
       />
       <SuccessFlash success={success} />
     </div>

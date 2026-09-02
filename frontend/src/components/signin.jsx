@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
@@ -18,6 +18,8 @@ function SignIn() {
 
   const navigate = useNavigate();
   const reduced = usePrefersReducedMotion();
+  const headingRef = useRef(null);
+  const panelRef = useRef(null);
 
   const showAlert = (msg, type) => {
     setAlertMsg(msg);
@@ -55,7 +57,12 @@ function SignIn() {
   return (
     <div className="relative min-h-screen w-full overflow-x-hidden bg-[#08080b] text-white">
       {/* galaxy backdrop — one shared fixed layer behind the entire page */}
-      <GalaxyScene reduced={reduced} success={success} />
+      <GalaxyScene
+        reduced={reduced}
+        success={success}
+        headingRef={headingRef}
+        panelRef={panelRef}
+      />
 
       {/* film-grain texture, matching the landing page surface */}
       <div
@@ -110,7 +117,7 @@ function SignIn() {
       <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 pb-16 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-10 lg:pb-0 lg:pt-4 lg:min-h-[calc(100vh-104px)]">
         {/* LEFT — story + cinematic network (desktop only) */}
         <div className="relative hidden lg:flex lg:h-full lg:min-h-[560px] lg:flex-col lg:justify-center">
-          <div className="relative z-10 max-w-md">
+          <div ref={headingRef} className="relative z-10 max-w-md">
             <span className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.03] px-4 py-1.5 text-xs font-medium tracking-wide text-violet-300">
               A LIVING NETWORK FOR LOST &amp; FOUND
             </span>
@@ -137,6 +144,7 @@ function SignIn() {
           </div>
 
           <motion.div
+            ref={panelRef}
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
