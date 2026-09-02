@@ -1,1496 +1,2989 @@
 {
-  "categories": [
-    {
-      "id": "cat_1",
-      "name": "Tools",
-      "slug": "jewelery"
-    },
-    {
-      "id": "cat_2",
-      "name": "Automotive",
-      "slug": "electronics"
-    },
-    {
-      "id": "cat_3",
-      "name": "Shoes",
-      "slug": "jewelery"
-    },
-    {
-      "id": "cat_4",
-      "name": "Kids",
-      "slug": "kids"
-    },
-    {
-      "id": "cat_5",
-      "name": "Games",
-      "slug": "grocery"
-    },
-    {
-      "id": "cat_6",
-      "name": "Games",
-      "slug": "music"
-    },
-    {
-      "id": "cat_7",
-      "name": "Movies",
-      "slug": "health"
-    },
-    {
-      "id": "cat_8",
-      "name": "Outdoors",
-      "slug": "garden"
-    },
-    {
-      "id": "cat_9",
-      "name": "Kids",
-      "slug": "games"
-    },
-    {
-      "id": "cat_10",
-      "name": "Clothing",
-      "slug": "baby"
-    }
-  ],
   "products": [
     {
-      "id": "prod_1",
-      "title": "Small Steel Chips",
-      "slug": "small-steel-chips",
-      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
-      "price": 363,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_3",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=7014488997888"
-      ],
-      "sku": "BZBCIBW0",
-      "stock": 432,
-      "rating": 4.01,
-      "reviewsCount": 46,
-      "createdAt": "2025-09-15T04:09:01.589Z"
-    },
-    {
-      "id": "prod_2",
-      "title": "Sleek Rubber Shirt",
-      "slug": "sleek-rubber-shirt",
-      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
-      "price": 74,
-      "salePrice": 46.38,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=2096617842802688"
-      ],
-      "sku": "S5MCCNVY",
-      "stock": 593,
-      "rating": 1.6,
-      "reviewsCount": 933,
-      "createdAt": "2025-12-13T12:24:43.480Z"
-    },
-    {
-      "id": "prod_3",
-      "title": "Luxurious Rubber Chicken",
-      "slug": "luxurious-rubber-chicken",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 89,
-      "salePrice": 60.81,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8486598937149440"
-      ],
-      "sku": "XYONI06E",
-      "stock": 684,
-      "rating": 3.19,
-      "reviewsCount": 482,
-      "createdAt": "2025-07-22T19:34:54.918Z"
-    },
-    {
-      "id": "prod_4",
-      "title": "Handcrafted Bronze Soap",
-      "slug": "handcrafted-bronze-soap",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 250,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_2",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8190430048944128"
-      ],
-      "sku": "OGBFKJQW",
-      "stock": 208,
-      "rating": 3.62,
-      "reviewsCount": 1093,
-      "createdAt": "2025-06-06T06:15:46.517Z"
-    },
-    {
-      "id": "prod_5",
-      "title": "Intelligent Steel Chips",
-      "slug": "intelligent-steel-chips",
-      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
-      "price": 422,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=3559196870049792"
-      ],
-      "sku": "TVBJVK5Z",
-      "stock": 196,
-      "rating": 3.29,
-      "reviewsCount": 1042,
-      "createdAt": "2025-12-13T23:07:35.779Z"
-    },
-    {
-      "id": "prod_6",
-      "title": "Tasty Concrete Pizza",
-      "slug": "tasty-concrete-pizza",
-      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
-      "price": 197,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_6",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=7464603877376000"
-      ],
-      "sku": "AMXHBXH8",
-      "stock": 296,
-      "rating": 4.18,
-      "reviewsCount": 1605,
-      "createdAt": "2025-10-31T03:34:45.375Z"
-    },
-    {
-      "id": "prod_7",
-      "title": "Ergonomic Steel Chips",
-      "slug": "ergonomic-steel-chips",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 215,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_2",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=2643506482905088"
-      ],
-      "sku": "00OCHIJM",
-      "stock": 772,
-      "rating": 1.43,
-      "reviewsCount": 1212,
-      "createdAt": "2025-12-03T10:41:11.599Z"
-    },
-    {
-      "id": "prod_8",
-      "title": "Unbranded Plastic Tuna",
-      "slug": "unbranded-plastic-tuna",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 62,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5614170407960576"
-      ],
-      "sku": "RK53MJFK",
-      "stock": 666,
-      "rating": 4.96,
-      "reviewsCount": 1459,
-      "createdAt": "2025-05-28T15:32:57.102Z"
-    },
-    {
-      "id": "prod_9",
-      "title": "Generic Concrete Salad",
-      "slug": "generic-concrete-salad",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 283,
-      "salePrice": 264.97,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6424337886216192"
-      ],
-      "sku": "QLIYELFU",
-      "stock": 40,
-      "rating": 1.81,
-      "reviewsCount": 1045,
-      "createdAt": "2025-04-15T01:54:39.296Z"
-    },
-    {
-      "id": "prod_10",
-      "title": "Modern Bronze Chair",
-      "slug": "modern-bronze-chair",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 222,
-      "salePrice": 159.09,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5732275362725888"
-      ],
-      "sku": "TJYVHU8F",
-      "stock": 605,
-      "rating": 3.07,
-      "reviewsCount": 821,
-      "createdAt": "2025-06-16T10:18:35.438Z"
-    },
-    {
-      "id": "prod_11",
-      "title": "Oriental Wooden Bike",
-      "slug": "oriental-wooden-bike",
-      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
-      "price": 472,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=1452152243355648"
-      ],
-      "sku": "SVCOID6S",
-      "stock": 456,
-      "rating": 1.63,
-      "reviewsCount": 1608,
-      "createdAt": "2025-10-11T17:46:46.035Z"
-    },
-    {
-      "id": "prod_12",
-      "title": "Intelligent Plastic Salad",
-      "slug": "intelligent-plastic-salad",
-      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
-      "price": 443,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=1099670520594432"
-      ],
-      "sku": "TMJU6GEE",
-      "stock": 427,
-      "rating": 1.91,
-      "reviewsCount": 1,
-      "createdAt": "2025-03-06T21:30:30.585Z"
-    },
-    {
-      "id": "prod_13",
-      "title": "Fantastic Fresh Gloves",
-      "slug": "fantastic-fresh-gloves",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 8,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_5",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=4366960202612736"
-      ],
-      "sku": "DG7GKFWA",
-      "stock": 323,
-      "rating": 3.6,
-      "reviewsCount": 437,
-      "createdAt": "2025-06-24T02:42:42.859Z"
-    },
-    {
-      "id": "prod_14",
-      "title": "Bespoke Metal Shirt",
-      "slug": "bespoke-metal-shirt",
-      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
-      "price": 185,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=2223661895385088"
-      ],
-      "sku": "FHUII9HZ",
-      "stock": 36,
-      "rating": 4.92,
-      "reviewsCount": 533,
-      "createdAt": "2025-05-21T23:32:03.370Z"
-    },
-    {
-      "id": "prod_15",
-      "title": "Tasty Granite Shirt",
-      "slug": "tasty-granite-shirt",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 30,
-      "salePrice": 21.05,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5713728943161344"
-      ],
-      "sku": "EG8WURZY",
-      "stock": 242,
-      "rating": 4.21,
-      "reviewsCount": 1185,
-      "createdAt": "2025-04-29T03:24:37.533Z"
-    },
-    {
-      "id": "prod_16",
-      "title": "Ergonomic Soft Pants",
-      "slug": "ergonomic-soft-pants",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 122,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=4236091490041856"
-      ],
-      "sku": "DYDOXO5N",
-      "stock": 836,
-      "rating": 1.38,
-      "reviewsCount": 301,
-      "createdAt": "2025-09-04T09:17:03.601Z"
-    },
-    {
-      "id": "prod_17",
-      "title": "Sleek Wooden Chicken",
-      "slug": "sleek-wooden-chicken",
-      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
-      "price": 25,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6102957254770688"
-      ],
-      "sku": "D1IVOELE",
-      "stock": 96,
-      "rating": 2.8,
-      "reviewsCount": 348,
-      "createdAt": "2025-01-21T04:20:02.865Z"
-    },
-    {
-      "id": "prod_18",
-      "title": "Handcrafted Plastic Shirt",
-      "slug": "handcrafted-plastic-shirt",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 261,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_2",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6086075516715008"
-      ],
-      "sku": "LJ7CVXSH",
-      "stock": 258,
-      "rating": 2.6,
-      "reviewsCount": 457,
-      "createdAt": "2025-05-03T13:51:27.119Z"
-    },
-    {
-      "id": "prod_19",
-      "title": "Intelligent Soft Chips",
-      "slug": "intelligent-soft-chips",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 280,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_3",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=2178411709595648"
-      ],
-      "sku": "Z5XTYTSD",
-      "stock": 188,
-      "rating": 4.43,
-      "reviewsCount": 678,
-      "createdAt": "2025-09-19T16:24:16.820Z"
-    },
-    {
-      "id": "prod_20",
-      "title": "Fantastic Metal Fish",
-      "slug": "fantastic-metal-fish",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 424,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=3643485292855296"
-      ],
-      "sku": "MTDQ5WAM",
-      "stock": 899,
-      "rating": 3.98,
-      "reviewsCount": 1338,
-      "createdAt": "2025-05-23T02:59:57.272Z"
-    },
-    {
-      "id": "prod_21",
-      "title": "Bespoke Steel Pants",
-      "slug": "bespoke-steel-pants",
-      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
-      "price": 55,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=45590733914112"
-      ],
-      "sku": "H9IYUGRE",
-      "stock": 995,
-      "rating": 4.72,
-      "reviewsCount": 448,
-      "createdAt": "2025-10-27T06:12:45.049Z"
-    },
-    {
-      "id": "prod_22",
-      "title": "Handmade Steel Bike",
-      "slug": "handmade-steel-bike",
-      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
-      "price": 249,
-      "salePrice": 158.37,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5851372979224576"
-      ],
-      "sku": "KQIEJZX5",
-      "stock": 509,
-      "rating": 2.69,
-      "reviewsCount": 735,
-      "createdAt": "2025-05-12T05:02:38.595Z"
-    },
-    {
-      "id": "prod_23",
-      "title": "Incredible Concrete Bike",
-      "slug": "incredible-concrete-bike",
-      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
-      "price": 297,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=4384183535271936"
-      ],
-      "sku": "TUDQNLVD",
-      "stock": 577,
-      "rating": 3.31,
-      "reviewsCount": 1338,
-      "createdAt": "2025-07-03T16:51:45.975Z"
-    },
-    {
-      "id": "prod_24",
-      "title": "Luxurious Wooden Bike",
-      "slug": "luxurious-wooden-bike",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 363,
-      "salePrice": 294.55,
-      "currency": "USD",
-      "categoryId": "cat_1",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6922519166582784"
-      ],
-      "sku": "E2AZWTXH",
-      "stock": 915,
-      "rating": 2.97,
-      "reviewsCount": 1767,
-      "createdAt": "2025-08-17T08:43:39.260Z"
-    },
-    {
-      "id": "prod_25",
-      "title": "Handmade Steel Sausages",
-      "slug": "handmade-steel-sausages",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 465,
-      "salePrice": 410.24,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5154752300056576"
-      ],
-      "sku": "XYQ4IINB",
-      "stock": 851,
-      "rating": 3.67,
-      "reviewsCount": 537,
-      "createdAt": "2025-09-05T19:04:51.351Z"
-    },
-    {
-      "id": "prod_26",
-      "title": "Recycled Wooden Pants",
-      "slug": "recycled-wooden-pants",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 281,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8376846907342848"
-      ],
-      "sku": "Z46CCFZM",
-      "stock": 140,
-      "rating": 1.2,
-      "reviewsCount": 508,
-      "createdAt": "2025-06-24T06:44:59.983Z"
-    },
-    {
-      "id": "prod_27",
-      "title": "Elegant Fresh Gloves",
-      "slug": "elegant-fresh-gloves",
-      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
-      "price": 372,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_2",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6327414091153408"
-      ],
-      "sku": "HMYIIOQO",
-      "stock": 256,
-      "rating": 4.72,
-      "reviewsCount": 1735,
-      "createdAt": "2025-05-21T06:27:27.777Z"
-    },
-    {
-      "id": "prod_28",
-      "title": "Refined Steel Hat",
-      "slug": "refined-steel-hat",
-      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
-      "price": 7,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_8",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=1749864205516800"
-      ],
-      "sku": "E4HON3TS",
-      "stock": 338,
-      "rating": 2.73,
-      "reviewsCount": 55,
-      "createdAt": "2025-08-15T09:12:39.827Z"
-    },
-    {
-      "id": "prod_29",
-      "title": "Bespoke Bronze Table",
-      "slug": "bespoke-bronze-table",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 291,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=4193734161858560"
-      ],
-      "sku": "9XYHQAR1",
-      "stock": 250,
-      "rating": 4.82,
-      "reviewsCount": 74,
-      "createdAt": "2025-12-16T07:07:31.491Z"
-    },
-    {
-      "id": "prod_30",
-      "title": "Licensed Concrete Pants",
-      "slug": "licensed-concrete-pants",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 271,
-      "salePrice": 201.62,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6935485381345280"
-      ],
-      "sku": "GDXCS5Q3",
-      "stock": 194,
-      "rating": 4.96,
-      "reviewsCount": 1063,
-      "createdAt": "2025-08-02T07:51:27.087Z"
-    },
-    {
-      "id": "prod_31",
-      "title": "Sleek Metal Tuna",
-      "slug": "sleek-metal-tuna",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 73,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8732811747917824"
-      ],
-      "sku": "WIK2NOGQ",
-      "stock": 439,
-      "rating": 4.01,
-      "reviewsCount": 1488,
-      "createdAt": "2025-12-01T20:02:23.047Z"
-    },
-    {
-      "id": "prod_32",
-      "title": "Incredible Steel Mouse",
-      "slug": "incredible-steel-mouse",
-      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
-      "price": 482,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6201455788687360"
-      ],
-      "sku": "P3AU9RFE",
-      "stock": 549,
-      "rating": 2.85,
-      "reviewsCount": 187,
-      "createdAt": "2025-04-13T15:27:27.144Z"
-    },
-    {
-      "id": "prod_33",
-      "title": "Intelligent Rubber Sausages",
-      "slug": "intelligent-rubber-sausages",
-      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
-      "price": 143,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_6",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6646384526622720"
-      ],
-      "sku": "EYRBJQ2F",
-      "stock": 566,
-      "rating": 1.75,
-      "reviewsCount": 712,
-      "createdAt": "2025-11-02T13:34:29.349Z"
-    },
-    {
-      "id": "prod_34",
-      "title": "Oriental Bronze Chair",
-      "slug": "oriental-bronze-chair",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 174,
-      "salePrice": 146.87,
-      "currency": "USD",
-      "categoryId": "cat_1",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=366852450549760"
-      ],
-      "sku": "JRYHAT16",
-      "stock": 764,
-      "rating": 2.73,
-      "reviewsCount": 983,
-      "createdAt": "2025-03-10T22:45:36.645Z"
-    },
-    {
-      "id": "prod_35",
-      "title": "Recycled Plastic Mouse",
-      "slug": "recycled-plastic-mouse",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 235,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_1",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5547084499386368"
-      ],
-      "sku": "WDS2GN0C",
-      "stock": 934,
-      "rating": 1.46,
-      "reviewsCount": 1006,
-      "createdAt": "2025-06-30T14:12:30.216Z"
-    },
-    {
-      "id": "prod_36",
-      "title": "Luxurious Granite Tuna",
-      "slug": "luxurious-granite-tuna",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 344,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5786398426660864"
-      ],
-      "sku": "W1RADWNZ",
-      "stock": 677,
-      "rating": 3.22,
-      "reviewsCount": 776,
-      "createdAt": "2025-06-04T04:37:21.205Z"
-    },
-    {
-      "id": "prod_37",
-      "title": "Generic Bronze Table",
-      "slug": "generic-bronze-table",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 407,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5637963327209472"
-      ],
-      "sku": "NOXEUCCG",
-      "stock": 69,
-      "rating": 3,
-      "reviewsCount": 429,
-      "createdAt": "2025-11-23T16:30:08.441Z"
-    },
-    {
-      "id": "prod_38",
-      "title": "Practical Steel Chair",
-      "slug": "practical-steel-chair",
-      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
-      "price": 51,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=641210330906624"
-      ],
-      "sku": "EJNQG1LO",
-      "stock": 260,
-      "rating": 1.5,
-      "reviewsCount": 563,
-      "createdAt": "2025-07-02T10:01:46.846Z"
-    },
-    {
-      "id": "prod_39",
-      "title": "Electronic Metal Chicken",
-      "slug": "electronic-metal-chicken",
-      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
-      "price": 177,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=352959051333632"
-      ],
-      "sku": "JPNXHXBQ",
-      "stock": 751,
-      "rating": 4.51,
-      "reviewsCount": 1137,
-      "createdAt": "2025-03-10T23:26:43.904Z"
-    },
-    {
-      "id": "prod_40",
-      "title": "Bespoke Frozen Fish",
-      "slug": "bespoke-frozen-fish",
-      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
-      "price": 209,
-      "salePrice": 182.68,
-      "currency": "USD",
-      "categoryId": "cat_8",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5229075637469184"
-      ],
-      "sku": "LRVYREQG",
-      "stock": 751,
-      "rating": 3.15,
-      "reviewsCount": 1480,
-      "createdAt": "2025-03-30T01:31:20.085Z"
-    },
-    {
-      "id": "prod_41",
-      "title": "Gorgeous Bronze Shirt",
-      "slug": "gorgeous-bronze-shirt",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 452,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_5",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=7444067078111232"
-      ],
-      "sku": "OJIT6O30",
-      "stock": 959,
-      "rating": 4.31,
-      "reviewsCount": 1811,
-      "createdAt": "2025-02-24T06:20:38.073Z"
-    },
-    {
-      "id": "prod_42",
-      "title": "Electronic Plastic Gloves",
-      "slug": "electronic-plastic-gloves",
-      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
-      "price": 479,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_10",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=4346162339381248"
-      ],
-      "sku": "ZUD5R5IB",
-      "stock": 328,
-      "rating": 2.24,
-      "reviewsCount": 1107,
-      "createdAt": "2025-04-29T00:03:22.031Z"
-    },
-    {
-      "id": "prod_43",
-      "title": "Gorgeous Soft Sausages",
-      "slug": "gorgeous-soft-sausages",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 397,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_2",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=821511506100224"
-      ],
-      "sku": "VUY3ZY3R",
-      "stock": 737,
-      "rating": 3.83,
-      "reviewsCount": 1776,
-      "createdAt": "2025-06-14T05:05:44.226Z"
-    },
-    {
-      "id": "prod_44",
-      "title": "Fantastic Metal Computer",
-      "slug": "fantastic-metal-computer",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 485,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5568413244063744"
-      ],
-      "sku": "R6P5QHD4",
-      "stock": 397,
-      "rating": 1.64,
-      "reviewsCount": 1644,
-      "createdAt": "2025-02-07T22:18:03.483Z"
-    },
-    {
-      "id": "prod_45",
-      "title": "Handcrafted Bronze Car",
-      "slug": "handcrafted-bronze-car",
-      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
-      "price": 259,
-      "salePrice": 196.69,
-      "currency": "USD",
-      "categoryId": "cat_6",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=3371131606138880"
-      ],
-      "sku": "RMSOEWUZ",
-      "stock": 592,
-      "rating": 2.27,
-      "reviewsCount": 1507,
-      "createdAt": "2025-08-24T15:24:21.323Z"
-    },
-    {
-      "id": "prod_46",
-      "title": "Practical Metal Computer",
-      "slug": "practical-metal-computer",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 243,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_6",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6350835344736256"
-      ],
-      "sku": "QFUK6QUF",
-      "stock": 11,
-      "rating": 2.27,
-      "reviewsCount": 810,
-      "createdAt": "2025-07-12T09:51:01.935Z"
-    },
-    {
-      "id": "prod_47",
-      "title": "Bespoke Steel Fish",
-      "slug": "bespoke-steel-fish",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 63,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5847566516224000"
-      ],
-      "sku": "KKGAEXON",
-      "stock": 478,
-      "rating": 2.12,
-      "reviewsCount": 571,
-      "createdAt": "2025-11-30T05:11:22.927Z"
-    },
-    {
-      "id": "prod_48",
-      "title": "Luxurious Granite Bike",
-      "slug": "luxurious-granite-bike",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 221,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_1",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8808146134892544"
-      ],
-      "sku": "YY2KT2WV",
-      "stock": 993,
-      "rating": 4.51,
-      "reviewsCount": 1839,
-      "createdAt": "2025-12-03T12:51:35.178Z"
-    },
-    {
-      "id": "prod_49",
-      "title": "Incredible Granite Chicken",
-      "slug": "incredible-granite-chicken",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 485,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=1952842810130432"
-      ],
-      "sku": "HISZCHAN",
-      "stock": 902,
-      "rating": 3.95,
-      "reviewsCount": 1474,
-      "createdAt": "2025-12-13T21:12:26.574Z"
-    },
-    {
-      "id": "prod_50",
-      "title": "Refined Concrete Chips",
-      "slug": "refined-concrete-chips",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 476,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_5",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=961573164154880"
-      ],
-      "sku": "CKHABESO",
-      "stock": 353,
-      "rating": 1.16,
-      "reviewsCount": 459,
-      "createdAt": "2025-05-31T10:29:24.919Z"
-    },
-    {
-      "id": "prod_51",
-      "title": "Incredible Steel Pants",
-      "slug": "incredible-steel-pants",
-      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
-      "price": 488,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=291076237688832"
-      ],
-      "sku": "XHJPOBGG",
-      "stock": 162,
-      "rating": 3.48,
-      "reviewsCount": 266,
-      "createdAt": "2025-01-31T23:35:44.685Z"
-    },
-    {
-      "id": "prod_52",
-      "title": "Ergonomic Soft Sausages",
-      "slug": "ergonomic-soft-sausages",
-      "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 476,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8279206374932480"
-      ],
-      "sku": "P5VSRY2A",
-      "stock": 26,
-      "rating": 3.65,
-      "reviewsCount": 822,
-      "createdAt": "2025-08-15T01:29:55.364Z"
-    },
-    {
-      "id": "prod_53",
-      "title": "Oriental Soft Shoes",
-      "slug": "oriental-soft-shoes",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 494,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5351453728178176"
-      ],
-      "sku": "KNOYPQZP",
-      "stock": 63,
-      "rating": 4.48,
-      "reviewsCount": 937,
-      "createdAt": "2025-12-17T00:45:29.202Z"
-    },
-    {
-      "id": "prod_54",
-      "title": "Practical Bronze Ball",
-      "slug": "practical-bronze-ball",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 11,
-      "salePrice": 9.49,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=7321961361309696"
-      ],
-      "sku": "XZKZUYAL",
-      "stock": 726,
-      "rating": 4.77,
-      "reviewsCount": 1890,
-      "createdAt": "2025-03-29T03:17:11.649Z"
-    },
-    {
-      "id": "prod_55",
-      "title": "Luxurious Plastic Bike",
-      "slug": "luxurious-plastic-bike",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 124,
-      "salePrice": 103.48,
-      "currency": "USD",
-      "categoryId": "cat_3",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8593327721021440"
-      ],
-      "sku": "HBCESFKC",
-      "stock": 46,
-      "rating": 1.28,
-      "reviewsCount": 716,
-      "createdAt": "2025-09-23T09:44:48.229Z"
-    },
-    {
-      "id": "prod_56",
-      "title": "Electronic Steel Chicken",
-      "slug": "electronic-steel-chicken",
-      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
-      "price": 252,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_8",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=7488328634990592"
-      ],
-      "sku": "WJQOYYY5",
-      "stock": 877,
-      "rating": 3.15,
-      "reviewsCount": 1584,
-      "createdAt": "2025-08-05T04:48:28.245Z"
-    },
-    {
-      "id": "prod_57",
-      "title": "Awesome Bronze Shoes",
-      "slug": "awesome-bronze-shoes",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 19,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5758855118061568"
-      ],
-      "sku": "HNDT8C0Y",
-      "stock": 350,
-      "rating": 3.41,
-      "reviewsCount": 1216,
-      "createdAt": "2025-05-29T03:38:20.108Z"
-    },
-    {
-      "id": "prod_58",
-      "title": "Generic Plastic Towels",
-      "slug": "generic-plastic-towels",
-      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
-      "price": 221,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=4930957983350784"
-      ],
-      "sku": "VRMUOICW",
-      "stock": 863,
-      "rating": 4.31,
-      "reviewsCount": 1395,
-      "createdAt": "2025-01-17T21:31:02.270Z"
-    },
-    {
-      "id": "prod_59",
-      "title": "Licensed Bronze Shoes",
-      "slug": "licensed-bronze-shoes",
-      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
-      "price": 464,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_8",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=2326058714005504"
-      ],
-      "sku": "4S2YCULK",
-      "stock": 209,
-      "rating": 4.59,
-      "reviewsCount": 1267,
-      "createdAt": "2025-06-01T21:35:03.781Z"
-    },
-    {
-      "id": "prod_60",
-      "title": "Gorgeous Plastic Car",
-      "slug": "gorgeous-plastic-car",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 271,
-      "salePrice": 180.17,
-      "currency": "USD",
-      "categoryId": "cat_6",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=1368217863847936"
-      ],
-      "sku": "O8HDBBHL",
-      "stock": 412,
-      "rating": 1.53,
-      "reviewsCount": 1794,
-      "createdAt": "2025-02-14T08:17:44.325Z"
-    },
-    {
-      "id": "prod_61",
-      "title": "Recycled Granite Chicken",
-      "slug": "recycled-granite-chicken",
+      "_id": "81f7e8ccd249cd176eac6fdf",
+      "title": "Gorgeous Face Mask",
+      "brand": "Parisian and Sons",
+      "category": "Health",
+      "subCategory": "Metal",
       "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
-      "price": 487,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_3",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=368111752577024"
+        "https://loremflickr.com/1184/472/medicine?lock=3604",
+        "https://loremflickr.com/1133/1040/medicine?lock=94908",
+        "https://loremflickr.com/1184/773/medicine?lock=30101",
+        "https://loremflickr.com/967/548/medicine?lock=86928"
       ],
-      "sku": "OALHLA15",
-      "stock": 549,
-      "rating": 4.44,
-      "reviewsCount": 241,
-      "createdAt": "2025-06-18T09:46:04.555Z"
+      "price": {
+        "mrp": 156378,
+        "sellingPrice": 67243,
+        "discount": 57,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 611,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.1,
+        "totalRatings": 4458
+      },
+      "specifications": {
+        "Color": "accomplished 297",
+        "Weight": "offensive 384",
+        "Battery": "zany 370",
+        "Dimensions": "periodic 635"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "bestseller",
+        "trending"
+      ],
+      "createdAt": "2026-05-22T11:58:08.949Z",
+      "updatedAt": "2026-06-29T08:54:39.334Z"
     },
     {
-      "id": "prod_62",
-      "title": "Recycled Plastic Mouse",
-      "slug": "recycled-plastic-mouse",
+      "_id": "c0bd72affe6b1dbec35c3fa2",
+      "title": "Practical Anklet",
+      "brand": "Bogisich and Sons",
+      "category": "Jewellery",
+      "subCategory": "Bronze",
       "description": "The Football Is Good For Training And Recreational Purposes",
-      "price": 448,
-      "salePrice": 357.47,
-      "currency": "USD",
-      "categoryId": "cat_4",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=6218523789492224"
+        "https://loremflickr.com/1055/674/jewellery?lock=99230",
+        "https://loremflickr.com/442/862/jewellery?lock=51760",
+        "https://loremflickr.com/660/1137/jewellery?lock=27860",
+        "https://loremflickr.com/503/871/jewellery?lock=94981"
       ],
-      "sku": "J25NTCG5",
-      "stock": 512,
-      "rating": 4.61,
-      "reviewsCount": 1748,
-      "createdAt": "2025-11-03T04:11:35.655Z"
+      "price": {
+        "mrp": 159822,
+        "sellingPrice": 97491,
+        "discount": 39,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 731,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.3,
+        "totalRatings": 2295
+      },
+      "specifications": {
+        "Size": "heavenly 720",
+        "Weight": "wooden 446"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "exclusive"
+      ],
+      "createdAt": "2025-12-10T21:37:47.627Z",
+      "updatedAt": "2026-06-29T07:25:45.269Z"
     },
     {
-      "id": "prod_63",
-      "title": "Unbranded Plastic Car",
-      "slug": "unbranded-plastic-car",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 6,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_1",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6739724119048192"
-      ],
-      "sku": "BBZCXMVU",
-      "stock": 236,
-      "rating": 3.13,
-      "reviewsCount": 1237,
-      "createdAt": "2025-03-28T02:06:30.430Z"
-    },
-    {
-      "id": "prod_64",
-      "title": "Fantastic Granite Shoes",
-      "slug": "fantastic-granite-shoes",
-      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
-      "price": 362,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_1",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=1330715476099072"
-      ],
-      "sku": "F8IGTQVK",
-      "stock": 532,
-      "rating": 1.51,
-      "reviewsCount": 60,
-      "createdAt": "2025-11-21T08:29:27.234Z"
-    },
-    {
-      "id": "prod_65",
-      "title": "Luxurious Cotton Pants",
-      "slug": "luxurious-cotton-pants",
-      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 269,
-      "salePrice": 164.72,
-      "currency": "USD",
-      "categoryId": "cat_3",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6641955643588608"
-      ],
-      "sku": "NB1YJQD5",
-      "stock": 327,
-      "rating": 1.54,
-      "reviewsCount": 1071,
-      "createdAt": "2025-11-16T18:12:05.066Z"
-    },
-    {
-      "id": "prod_66",
-      "title": "Gorgeous Fresh Pants",
-      "slug": "gorgeous-fresh-pants",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 299,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_8",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5844076586860544"
-      ],
-      "sku": "UT5AXJAY",
-      "stock": 746,
-      "rating": 3.32,
-      "reviewsCount": 1173,
-      "createdAt": "2025-07-25T21:58:48.559Z"
-    },
-    {
-      "id": "prod_67",
-      "title": "Bespoke Bronze Shirt",
-      "slug": "bespoke-bronze-shirt",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 145,
-      "salePrice": 120.91,
-      "currency": "USD",
-      "categoryId": "cat_7",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=5472370972164096"
-      ],
-      "sku": "ZFMUZKBV",
-      "stock": 237,
-      "rating": 2.24,
-      "reviewsCount": 15,
-      "createdAt": "2025-11-23T07:42:11.508Z"
-    },
-    {
-      "id": "prod_68",
-      "title": "Gorgeous Bronze Pants",
-      "slug": "gorgeous-bronze-pants",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 126,
-      "salePrice": 102.67,
-      "currency": "USD",
-      "categoryId": "cat_2",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=791621387943936"
-      ],
-      "sku": "HNA3TQ43",
-      "stock": 525,
-      "rating": 2.42,
-      "reviewsCount": 36,
-      "createdAt": "2025-08-02T16:14:29.752Z"
-    },
-    {
-      "id": "prod_69",
-      "title": "Handcrafted Frozen Chips",
-      "slug": "handcrafted-frozen-chips",
-      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 60,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_6",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=8732213359149056"
-      ],
-      "sku": "UR0OYFUA",
-      "stock": 723,
-      "rating": 4.63,
-      "reviewsCount": 1337,
-      "createdAt": "2025-03-05T20:34:16.975Z"
-    },
-    {
-      "id": "prod_70",
-      "title": "Unbranded Metal Towels",
-      "slug": "unbranded-metal-towels",
+      "_id": "31d0e533c0c88a87ce40987a",
+      "title": "Handcrafted Running Shoes",
+      "brand": "Simonis, Kilback and Kreiger",
+      "category": "Footwear",
+      "subCategory": "Frozen",
       "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
-      "price": 270,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_3",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=7553280171311104"
+        "https://loremflickr.com/779/793/shoe?lock=26946"
       ],
-      "sku": "LCBYKIQC",
-      "stock": 508,
-      "rating": 3.45,
-      "reviewsCount": 1473,
-      "createdAt": "2025-10-02T23:48:30.495Z"
+      "price": {
+        "mrp": 174789,
+        "sellingPrice": 113613,
+        "discount": 35,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 674,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.4,
+        "totalRatings": 3647
+      },
+      "specifications": {
+        "Dimensions": "anchored 942",
+        "Processor": "impossible 236",
+        "Battery": "unhappy 179"
+      },
+      "variants": [],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-01-29T11:49:11.642Z",
+      "updatedAt": "2026-06-29T01:15:42.264Z"
     },
     {
-      "id": "prod_71",
-      "title": "Sleek Bronze Chicken",
-      "slug": "sleek-bronze-chicken",
-      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
-      "price": 307,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_1",
+      "_id": "be62f01ae630dcd6bdc74c50",
+      "title": "Small Dash Cam",
+      "brand": "Mraz Inc",
+      "category": "Automotive",
+      "subCategory": "Steel",
+      "description": "The Football Is Good For Training And Recreational Purposes",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=5235328449249280"
+        "https://loremflickr.com/432/601/automotive?lock=30647",
+        "https://loremflickr.com/407/530/automotive?lock=10386"
       ],
-      "sku": "V9VTJXA3",
-      "stock": 369,
-      "rating": 4.18,
-      "reviewsCount": 673,
-      "createdAt": "2025-07-17T15:55:49.114Z"
+      "price": {
+        "mrp": 140703,
+        "sellingPrice": 71759,
+        "discount": 49,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 743,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.1,
+        "totalRatings": 872
+      },
+      "specifications": {
+        "Size": "wooden 197",
+        "Color": "verifiable 128",
+        "Warranty": "quick-witted 515",
+        "Processor": "educated 550"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "exclusive"
+      ],
+      "createdAt": "2025-11-22T07:15:27.079Z",
+      "updatedAt": "2026-06-29T09:02:37.428Z"
     },
     {
-      "id": "prod_72",
-      "title": "Rustic Granite Car",
-      "slug": "rustic-granite-car",
-      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
-      "price": 277,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
+      "_id": "3defe7ac87ecab0419eb1cdf",
+      "title": "Awesome Journal",
+      "brand": "Fahey, Borer and Hansen",
+      "category": "Books",
+      "subCategory": "Plastic",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=6166072296210432"
+        "https://loremflickr.com/500/1038/books?lock=3027",
+        "https://loremflickr.com/1037/455/books?lock=10213",
+        "https://loremflickr.com/1126/877/books?lock=13309",
+        "https://loremflickr.com/1194/1068/books?lock=62610"
       ],
-      "sku": "O5F8G0L7",
-      "stock": 596,
-      "rating": 3.15,
-      "reviewsCount": 946,
-      "createdAt": "2025-07-11T08:18:37.333Z"
+      "price": {
+        "mrp": 23276,
+        "sellingPrice": 21647,
+        "discount": 7,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 453,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.1,
+        "totalRatings": 599
+      },
+      "specifications": {
+        "Processor": "impressive 495",
+        "Weight": "frightened 679"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "sale",
+        "trending"
+      ],
+      "createdAt": "2026-01-25T18:54:03.434Z",
+      "updatedAt": "2026-06-29T06:42:12.964Z"
     },
     {
-      "id": "prod_73",
-      "title": "Awesome Plastic Bacon",
-      "slug": "awesome-plastic-bacon",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 178,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_9",
+      "_id": "1d9eedaffa93c5c7fe71bd4f",
+      "title": "Fantastic Running Shoes",
+      "brand": "Morissette - Klocko",
+      "category": "Footwear",
+      "subCategory": "Frozen",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=6719141182439424"
+        "https://loremflickr.com/436/1046/shoe?lock=75470",
+        "https://loremflickr.com/1032/432/shoe?lock=76855"
       ],
-      "sku": "XP7VJZWC",
-      "stock": 181,
-      "rating": 2.6,
-      "reviewsCount": 758,
-      "createdAt": "2025-12-06T04:48:37.553Z"
+      "price": {
+        "mrp": 182085,
+        "sellingPrice": 158414,
+        "discount": 13,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 42,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.1,
+        "totalRatings": 162
+      },
+      "specifications": {
+        "Size": "each 913",
+        "Battery": "understated 759"
+      },
+      "variants": [],
+      "tags": [
+        "new",
+        "limited"
+      ],
+      "createdAt": "2025-10-26T19:11:33.517Z",
+      "updatedAt": "2026-06-28T14:53:28.521Z"
     },
     {
-      "id": "prod_74",
-      "title": "Unbranded Metal Fish",
-      "slug": "unbranded-metal-fish",
-      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
-      "price": 289,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_2",
+      "_id": "6bf5a6317b768f59b4070f2b",
+      "title": "Elegant Plant Pot",
+      "brand": "Heaney - Powlowski",
+      "category": "Garden",
+      "subCategory": "Steel",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=7457428509556736"
+        "https://loremflickr.com/655/417/gardening?lock=25491"
       ],
-      "sku": "NKCNAPAB",
-      "stock": 815,
-      "rating": 3.07,
-      "reviewsCount": 471,
-      "createdAt": "2025-05-01T16:11:24.643Z"
+      "price": {
+        "mrp": 54071,
+        "sellingPrice": 37309,
+        "discount": 31,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 599,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.3,
+        "totalRatings": 3908
+      },
+      "specifications": {
+        "Size": "occasional 383",
+        "Battery": "fragrant 903",
+        "Warranty": "heavy 399"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-07-22T15:30:37.993Z",
+      "updatedAt": "2026-06-29T09:42:25.092Z"
     },
     {
-      "id": "prod_75",
-      "title": "Generic Granite Salad",
-      "slug": "generic-granite-salad",
-      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
-      "price": 182,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
-      "images": [
-        "https://loremflickr.com/640/480/product?lock=6151755513462784"
-      ],
-      "sku": "OSRINTSC",
-      "stock": 301,
-      "rating": 2.12,
-      "reviewsCount": 1080,
-      "createdAt": "2025-04-01T14:15:34.849Z"
-    },
-    {
-      "id": "prod_76",
-      "title": "Modern Granite Towels",
-      "slug": "modern-granite-towels",
+      "_id": "3bf10bf53e7ec2afce8d21c4",
+      "title": "Refined Backpack",
+      "brand": "Boehm, Osinski and Reichert",
+      "category": "Outdoors",
+      "subCategory": "Metal",
       "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
-      "price": 120,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=4790546260295680"
+        "https://loremflickr.com/896/869/outdoors?lock=70055"
       ],
-      "sku": "X4UECX7Q",
-      "stock": 940,
-      "rating": 2.53,
-      "reviewsCount": 665,
-      "createdAt": "2025-05-15T08:35:43.168Z"
+      "price": {
+        "mrp": 113997,
+        "sellingPrice": 90058,
+        "discount": 21,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 897,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.2,
+        "totalRatings": 1976
+      },
+      "specifications": {
+        "Dimensions": "orange 695",
+        "Material": "present 939",
+        "Size": "disloyal 427"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2026-01-07T02:31:02.443Z",
+      "updatedAt": "2026-06-29T00:22:45.948Z"
     },
     {
-      "id": "prod_77",
-      "title": "Handmade Plastic Chicken",
-      "slug": "handmade-plastic-chicken",
+      "_id": "fffa19e75c72afccedd313f1",
+      "title": "Oriental Floor Mat",
+      "brand": "Willms - Smitham",
+      "category": "Automotive",
+      "subCategory": "Fresh",
+      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
+      "images": [
+        "https://loremflickr.com/923/899/automotive?lock=68298",
+        "https://loremflickr.com/988/715/automotive?lock=90579",
+        "https://loremflickr.com/1007/633/automotive?lock=55932",
+        "https://loremflickr.com/853/762/automotive?lock=50904"
+      ],
+      "price": {
+        "mrp": 37341,
+        "sellingPrice": 19417,
+        "discount": 48,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 357,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.8,
+        "totalRatings": 4121
+      },
+      "specifications": {
+        "Material": "fortunate 736",
+        "Battery": "impractical 948"
+      },
+      "variants": [],
+      "tags": [
+        "exclusive"
+      ],
+      "createdAt": "2026-04-26T13:52:48.216Z",
+      "updatedAt": "2026-06-29T05:15:24.652Z"
+    },
+    {
+      "_id": "ea97a2c2b469bc3dedad227e",
+      "title": "Sleek Drill",
+      "brand": "Kautzer Group",
+      "category": "Tools",
+      "subCategory": "Bronze",
       "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 74,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_7",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=4462379282726912"
+        "https://loremflickr.com/1079/733/tool?lock=1938",
+        "https://loremflickr.com/677/1082/tool?lock=30346",
+        "https://loremflickr.com/1197/1046/tool?lock=96197"
       ],
-      "sku": "XJTZMZ9K",
-      "stock": 312,
-      "rating": 1.71,
-      "reviewsCount": 1414,
-      "createdAt": "2025-09-30T18:33:10.464Z"
+      "price": {
+        "mrp": 172219,
+        "sellingPrice": 161886,
+        "discount": 6,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 957,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3,
+        "totalRatings": 1532
+      },
+      "specifications": {
+        "Material": "detailed 338",
+        "Dimensions": "fitting 788"
+      },
+      "variants": [],
+      "tags": [
+        "sale"
+      ],
+      "createdAt": "2025-12-12T19:47:44.371Z",
+      "updatedAt": "2026-06-29T01:43:00.201Z"
     },
     {
-      "id": "prod_78",
-      "title": "Oriental Metal Keyboard",
-      "slug": "oriental-metal-keyboard",
-      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
-      "price": 21,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_8",
+      "_id": "dfa947672c61d2313318ffb4",
+      "title": "Oriental Thermometer",
+      "brand": "Bartoletti and Sons",
+      "category": "Health",
+      "subCategory": "Granite",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=4449389632290816"
+        "https://loremflickr.com/717/727/medicine?lock=20006",
+        "https://loremflickr.com/803/1125/medicine?lock=44996",
+        "https://loremflickr.com/640/908/medicine?lock=19883",
+        "https://loremflickr.com/431/604/medicine?lock=67430"
       ],
-      "sku": "SKL6OX6N",
-      "stock": 847,
-      "rating": 2.95,
-      "reviewsCount": 914,
-      "createdAt": "2025-11-13T22:31:01.223Z"
+      "price": {
+        "mrp": 29630,
+        "sellingPrice": 22223,
+        "discount": 25,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 774,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1,
+        "totalRatings": 292
+      },
+      "specifications": {
+        "Dimensions": "ambitious 685",
+        "Material": "overcooked 729"
+      },
+      "variants": [],
+      "tags": [
+        "sale",
+        "bestseller"
+      ],
+      "createdAt": "2025-09-12T11:02:04.009Z",
+      "updatedAt": "2026-06-29T00:18:21.288Z"
     },
     {
-      "id": "prod_79",
-      "title": "Awesome Plastic Hat",
-      "slug": "awesome-plastic-hat",
+      "_id": "536dd30b5cbdd9fdfaf3f04d",
+      "title": "Small Camp Stove",
+      "brand": "Greenholt - Parisian",
+      "category": "Outdoors",
+      "subCategory": "Fresh",
+      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
+      "images": [
+        "https://loremflickr.com/610/813/outdoors?lock=10664"
+      ],
+      "price": {
+        "mrp": 31798,
+        "sellingPrice": 23213,
+        "discount": 27,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 666,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.5,
+        "totalRatings": 2384
+      },
+      "specifications": {
+        "Dimensions": "questionable 473",
+        "Weight": "extra-small 886",
+        "Color": "high-level 234"
+      },
+      "variants": [],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2025-07-24T20:37:05.074Z",
+      "updatedAt": "2026-06-28T13:12:09.326Z"
+    },
+    {
+      "_id": "e2efede64dfc313bedc94e2b",
+      "title": "Small Notebook",
+      "brand": "Harber, Cummings and Harvey",
+      "category": "Books",
+      "subCategory": "Fresh",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/656/497/books?lock=84613",
+        "https://loremflickr.com/543/748/books?lock=22928",
+        "https://loremflickr.com/674/770/books?lock=17759"
+      ],
+      "price": {
+        "mrp": 115964,
+        "sellingPrice": 69578,
+        "discount": 40,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 105,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1,
+        "totalRatings": 2750
+      },
+      "specifications": {
+        "Size": "unnatural 255",
+        "Color": "golden 401"
+      },
+      "variants": [],
+      "tags": [
+        "sale"
+      ],
+      "createdAt": "2025-07-31T12:10:34.306Z",
+      "updatedAt": "2026-06-28T17:19:41.668Z"
+    },
+    {
+      "_id": "2bc2c8fbdb124b7f7a7afb7f",
+      "title": "Small Sandals",
+      "brand": "Wisoky, Weber and Mayert",
+      "category": "Footwear",
+      "subCategory": "Soft",
       "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
-      "price": 400,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_5",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=2064912998203392"
+        "https://loremflickr.com/515/723/shoe?lock=92911"
       ],
-      "sku": "PILI0DBH",
-      "stock": 566,
-      "rating": 1.71,
-      "reviewsCount": 1085,
-      "createdAt": "2025-04-13T01:35:20.869Z"
+      "price": {
+        "mrp": 111147,
+        "sellingPrice": 68911,
+        "discount": 38,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 854,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.4,
+        "totalRatings": 2515
+      },
+      "specifications": {
+        "Size": "mature 678",
+        "Dimensions": "untrue 868",
+        "Battery": "easy-going 366",
+        "Material": "noted 705"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-09-07T18:39:47.215Z",
+      "updatedAt": "2026-06-29T05:44:12.145Z"
     },
     {
-      "id": "prod_80",
-      "title": "Incredible Rubber Pants",
-      "slug": "incredible-rubber-pants",
-      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
-      "price": 415,
-      "salePrice": null,
-      "currency": "USD",
-      "categoryId": "cat_4",
+      "_id": "c764acd6efdfdaa9d6c04beb",
+      "title": "Recycled Floor Mat",
+      "brand": "Conn Group",
+      "category": "Automotive",
+      "subCategory": "Fresh",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
       "images": [
-        "https://loremflickr.com/640/480/product?lock=5254726134267904"
+        "https://loremflickr.com/832/1183/automotive?lock=1728"
       ],
-      "sku": "EOQSHWC9",
-      "stock": 912,
-      "rating": 2.94,
-      "reviewsCount": 1173,
-      "createdAt": "2025-11-09T16:39:35.487Z"
+      "price": {
+        "mrp": 41533,
+        "sellingPrice": 39456,
+        "discount": 5,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 726,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.3,
+        "totalRatings": 4209
+      },
+      "specifications": {
+        "Dimensions": "whopping 252",
+        "Processor": "parallel 563",
+        "Color": "good 597"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-09-23T16:50:18.279Z",
+      "updatedAt": "2026-06-29T06:30:09.764Z"
+    },
+    {
+      "_id": "9ed1d5a6e55a69bffa4dafb8",
+      "title": "Practical Puzzle",
+      "brand": "Lubowitz - Leuschke",
+      "category": "Toys",
+      "subCategory": "Frozen",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/889/871/toys?lock=92216"
+      ],
+      "price": {
+        "mrp": 15516,
+        "sellingPrice": 13499,
+        "discount": 13,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 199,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.6,
+        "totalRatings": 1222
+      },
+      "specifications": {
+        "Processor": "mountainous 492",
+        "Dimensions": "fond 345",
+        "Warranty": "soulful 391"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "new"
+      ],
+      "createdAt": "2025-10-23T22:47:29.875Z",
+      "updatedAt": "2026-06-29T07:16:27.904Z"
+    },
+    {
+      "_id": "aecbf559109cd4701be4f56d",
+      "title": "Elegant Wrench",
+      "brand": "Anderson, Swift and DuBuque",
+      "category": "Tools",
+      "subCategory": "Metal",
+      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
+      "images": [
+        "https://loremflickr.com/437/730/tool?lock=17706",
+        "https://loremflickr.com/840/570/tool?lock=99002",
+        "https://loremflickr.com/1092/411/tool?lock=78044"
+      ],
+      "price": {
+        "mrp": 191646,
+        "sellingPrice": 183980,
+        "discount": 4,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 591,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.9,
+        "totalRatings": 763
+      },
+      "specifications": {
+        "Size": "clumsy 424",
+        "Material": "cute 217",
+        "Weight": "live 486",
+        "Dimensions": "keen 433"
+      },
+      "variants": [],
+      "tags": [
+        "exclusive",
+        "trending",
+        "bestseller"
+      ],
+      "createdAt": "2025-07-03T19:10:04.121Z",
+      "updatedAt": "2026-06-28T14:49:14.925Z"
+    },
+    {
+      "_id": "aeaffbca1d49feb9dab7b8c1",
+      "title": "Electronic Hammer",
+      "brand": "Stanton LLC",
+      "category": "Tools",
+      "subCategory": "Soft",
+      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
+      "images": [
+        "https://loremflickr.com/1072/1020/tool?lock=12235"
+      ],
+      "price": {
+        "mrp": 178586,
+        "sellingPrice": 91079,
+        "discount": 49,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 462,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 5,
+        "totalRatings": 3733
+      },
+      "specifications": {
+        "Warranty": "complex 642",
+        "Material": "general 773"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-03-20T13:43:28.099Z",
+      "updatedAt": "2026-06-28T16:00:19.921Z"
+    },
+    {
+      "_id": "4cc1d28cfc13c4ce6fd7d0ca",
+      "title": "Practical Lantern",
+      "brand": "Cole - Mayer",
+      "category": "Outdoors",
+      "subCategory": "Metal",
+      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
+      "images": [
+        "https://loremflickr.com/524/1095/outdoors?lock=24259",
+        "https://loremflickr.com/563/509/outdoors?lock=41335",
+        "https://loremflickr.com/1186/878/outdoors?lock=99529"
+      ],
+      "price": {
+        "mrp": 38198,
+        "sellingPrice": 33232,
+        "discount": 13,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 720,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.3,
+        "totalRatings": 1260
+      },
+      "specifications": {
+        "Warranty": "perfumed 725",
+        "Weight": "watery 155"
+      },
+      "variants": [],
+      "tags": [
+        "exclusive",
+        "trending"
+      ],
+      "createdAt": "2026-01-07T10:31:55.708Z",
+      "updatedAt": "2026-06-28T11:58:16.080Z"
+    },
+    {
+      "_id": "e0a8c7ad38fc0aacaebfae1d",
+      "title": "Incredible Notebook",
+      "brand": "Mayer - Stiedemann",
+      "category": "Books",
+      "subCategory": "Concrete",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/667/460/books?lock=65084",
+        "https://loremflickr.com/836/658/books?lock=958",
+        "https://loremflickr.com/495/629/books?lock=78583",
+        "https://loremflickr.com/563/756/books?lock=40889"
+      ],
+      "price": {
+        "mrp": 86567,
+        "sellingPrice": 72716,
+        "discount": 16,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 572,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.1,
+        "totalRatings": 3052
+      },
+      "specifications": {
+        "Battery": "foolish 588",
+        "Size": "respectful 665",
+        "Material": "silent 979"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "trending",
+        "sale"
+      ],
+      "createdAt": "2025-10-30T09:43:32.747Z",
+      "updatedAt": "2026-06-28T17:45:15.293Z"
+    },
+    {
+      "_id": "27aafeddf4a5ca4d4a85cf1b",
+      "title": "Electronic Watering Can",
+      "brand": "Olson Inc",
+      "category": "Garden",
+      "subCategory": "Concrete",
+      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
+      "images": [
+        "https://loremflickr.com/592/1011/gardening?lock=45847",
+        "https://loremflickr.com/1007/1043/gardening?lock=13811",
+        "https://loremflickr.com/1099/683/gardening?lock=85063",
+        "https://loremflickr.com/578/1190/gardening?lock=64575"
+      ],
+      "price": {
+        "mrp": 97873,
+        "sellingPrice": 44043,
+        "discount": 55,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 196,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.9,
+        "totalRatings": 3364
+      },
+      "specifications": {
+        "Warranty": "quick-witted 875",
+        "Processor": "impressionable 151"
+      },
+      "variants": [],
+      "tags": [
+        "sale"
+      ],
+      "createdAt": "2025-08-20T02:34:20.608Z",
+      "updatedAt": "2026-06-29T05:48:12.487Z"
+    },
+    {
+      "_id": "47defb7bea35b0d1e66c7b37",
+      "title": "Recycled Notebook",
+      "brand": "Conroy, Hoeger and Johnston",
+      "category": "Books",
+      "subCategory": "Cotton",
+      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
+      "images": [
+        "https://loremflickr.com/845/612/books?lock=35037",
+        "https://loremflickr.com/1160/460/books?lock=7747",
+        "https://loremflickr.com/539/536/books?lock=72335",
+        "https://loremflickr.com/617/859/books?lock=12771"
+      ],
+      "price": {
+        "mrp": 110100,
+        "sellingPrice": 91383,
+        "discount": 17,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 714,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.6,
+        "totalRatings": 4254
+      },
+      "specifications": {
+        "Weight": "superficial 479",
+        "Material": "zigzag 966",
+        "Processor": "glass 303"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "new"
+      ],
+      "createdAt": "2025-11-10T19:48:48.311Z",
+      "updatedAt": "2026-06-29T08:00:43.978Z"
+    },
+    {
+      "_id": "7c1dd77387d0d59dff6a75f4",
+      "title": "Luxurious Ring",
+      "brand": "Gulgowski Inc",
+      "category": "Jewellery",
+      "subCategory": "Frozen",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/529/858/jewellery?lock=47527",
+        "https://loremflickr.com/578/1112/jewellery?lock=32581"
+      ],
+      "price": {
+        "mrp": 35855,
+        "sellingPrice": 30477,
+        "discount": 15,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 389,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.3,
+        "totalRatings": 3518
+      },
+      "specifications": {
+        "Warranty": "fickle 223",
+        "Battery": "measly 206"
+      },
+      "variants": [],
+      "tags": [
+        "trending",
+        "bestseller"
+      ],
+      "createdAt": "2025-10-06T20:33:36.154Z",
+      "updatedAt": "2026-06-28T11:01:04.019Z"
+    },
+    {
+      "_id": "27fb56cdd5ff0ab770b5ad09",
+      "title": "Modern Biography",
+      "brand": "Bednar, Weber and Rodriguez",
+      "category": "Books",
+      "subCategory": "Concrete",
+      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
+      "images": [
+        "https://loremflickr.com/910/494/books?lock=65396",
+        "https://loremflickr.com/517/435/books?lock=21191"
+      ],
+      "price": {
+        "mrp": 35733,
+        "sellingPrice": 22154,
+        "discount": 38,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 625,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.9,
+        "totalRatings": 1256
+      },
+      "specifications": {
+        "Size": "last 244",
+        "Dimensions": "well-informed 360"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "bestseller",
+        "sale"
+      ],
+      "createdAt": "2025-10-24T19:29:20.435Z",
+      "updatedAt": "2026-06-28T13:45:46.461Z"
+    },
+    {
+      "_id": "c5ebcaeb7fb389dea489fb4f",
+      "title": "Oriental Face Mask",
+      "brand": "Klocko, Swaniawski and Sipes",
+      "category": "Health",
+      "subCategory": "Steel",
+      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
+      "images": [
+        "https://loremflickr.com/795/406/medicine?lock=75047"
+      ],
+      "price": {
+        "mrp": 17440,
+        "sellingPrice": 8720,
+        "discount": 50,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 525,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.4,
+        "totalRatings": 1814
+      },
+      "specifications": {
+        "Battery": "crisp 804",
+        "Material": "gargantuan 151"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2026-03-03T17:14:38.392Z",
+      "updatedAt": "2026-06-28T16:14:38.617Z"
+    },
+    {
+      "_id": "97c91d7c63764bbcd4cef54c",
+      "title": "Licensed First Aid Kit",
+      "brand": "Sanford - Bruen",
+      "category": "Health",
+      "subCategory": "Frozen",
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "images": [
+        "https://loremflickr.com/453/858/medicine?lock=32014",
+        "https://loremflickr.com/608/460/medicine?lock=37486",
+        "https://loremflickr.com/897/414/medicine?lock=47176",
+        "https://loremflickr.com/711/1002/medicine?lock=25559"
+      ],
+      "price": {
+        "mrp": 55853,
+        "sellingPrice": 29044,
+        "discount": 48,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 577,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.5,
+        "totalRatings": 3238
+      },
+      "specifications": {
+        "Weight": "nippy 242",
+        "Color": "clumsy 123",
+        "Size": "fluid 926"
+      },
+      "variants": [],
+      "tags": [
+        "sale"
+      ],
+      "createdAt": "2025-09-24T19:19:44.212Z",
+      "updatedAt": "2026-06-29T05:26:43.741Z"
+    },
+    {
+      "_id": "97e6f4bbe49b6eeaf7c9189f",
+      "title": "Practical Garden Gloves",
+      "brand": "Hettinger - Nikolaus",
+      "category": "Garden",
+      "subCategory": "Concrete",
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "images": [
+        "https://loremflickr.com/920/1115/gardening?lock=75853",
+        "https://loremflickr.com/912/550/gardening?lock=58616",
+        "https://loremflickr.com/581/541/gardening?lock=9881",
+        "https://loremflickr.com/1113/1035/gardening?lock=98006"
+      ],
+      "price": {
+        "mrp": 192705,
+        "sellingPrice": 154164,
+        "discount": 20,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 909,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.4,
+        "totalRatings": 333
+      },
+      "specifications": {
+        "Processor": "lovely 230",
+        "Battery": "shadowy 626"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-11-17T02:05:07.360Z",
+      "updatedAt": "2026-06-28T19:22:30.743Z"
+    },
+    {
+      "_id": "90d236e0fb64dfcfea7e9371",
+      "title": "Intelligent Boots",
+      "brand": "Kulas - Schroeder",
+      "category": "Footwear",
+      "subCategory": "Rubber",
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "images": [
+        "https://loremflickr.com/705/667/shoe?lock=11077"
+      ],
+      "price": {
+        "mrp": 143194,
+        "sellingPrice": 127443,
+        "discount": 11,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 302,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.8,
+        "totalRatings": 2946
+      },
+      "specifications": {
+        "Warranty": "unwitting 329",
+        "Size": "disastrous 724"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-08-23T15:17:02.348Z",
+      "updatedAt": "2026-06-28T16:57:10.875Z"
+    },
+    {
+      "_id": "1dfeff872c7832fe28fcfda3",
+      "title": "Recycled Wrench",
+      "brand": "Hettinger - Volkman",
+      "category": "Tools",
+      "subCategory": "Cotton",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/1058/766/tool?lock=60381",
+        "https://loremflickr.com/964/926/tool?lock=69751",
+        "https://loremflickr.com/820/620/tool?lock=48217",
+        "https://loremflickr.com/804/955/tool?lock=34091"
+      ],
+      "price": {
+        "mrp": 32717,
+        "sellingPrice": 27809,
+        "discount": 15,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 769,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.9,
+        "totalRatings": 2428
+      },
+      "specifications": {
+        "Battery": "tangible 809",
+        "Size": "suspicious 237",
+        "Processor": "adored 343",
+        "Warranty": "overcooked 233"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "sale"
+      ],
+      "createdAt": "2025-10-11T12:51:27.941Z",
+      "updatedAt": "2026-06-29T09:03:04.173Z"
+    },
+    {
+      "_id": "7fc60d47acb371ccad27b376",
+      "title": "Ergonomic Plant Pot",
+      "brand": "Hirthe, Nikolaus and Haag",
+      "category": "Garden",
+      "subCategory": "Steel",
+      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
+      "images": [
+        "https://loremflickr.com/1027/850/gardening?lock=82590"
+      ],
+      "price": {
+        "mrp": 157956,
+        "sellingPrice": 143740,
+        "discount": 9,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 683,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.3,
+        "totalRatings": 1297
+      },
+      "specifications": {
+        "Battery": "mixed 727",
+        "Size": "polished 188",
+        "Color": "complex 926"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-11-20T21:06:15.316Z",
+      "updatedAt": "2026-06-28T12:00:16.960Z"
+    },
+    {
+      "_id": "4ddfab0ebc9d0a2b43aeaa71",
+      "title": "Awesome Pruning Shears",
+      "brand": "King and Sons",
+      "category": "Garden",
+      "subCategory": "Bronze",
+      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
+      "images": [
+        "https://loremflickr.com/928/659/gardening?lock=20093",
+        "https://loremflickr.com/687/647/gardening?lock=9878"
+      ],
+      "price": {
+        "mrp": 106056,
+        "sellingPrice": 50907,
+        "discount": 52,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 126,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.4,
+        "totalRatings": 4204
+      },
+      "specifications": {
+        "Material": "personal 531",
+        "Battery": "fearless 859",
+        "Processor": "hefty 595"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2025-11-14T21:30:45.473Z",
+      "updatedAt": "2026-06-28T15:27:35.990Z"
+    },
+    {
+      "_id": "4ccdddae840ffd2ff9938d06",
+      "title": "Electronic Thermometer",
+      "brand": "Fadel - Stroman",
+      "category": "Health",
+      "subCategory": "Cotton",
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "images": [
+        "https://loremflickr.com/697/882/medicine?lock=72092",
+        "https://loremflickr.com/803/669/medicine?lock=85556",
+        "https://loremflickr.com/702/1120/medicine?lock=18482",
+        "https://loremflickr.com/803/642/medicine?lock=38784"
+      ],
+      "price": {
+        "mrp": 150236,
+        "sellingPrice": 66104,
+        "discount": 56,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 827,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.7,
+        "totalRatings": 3474
+      },
+      "specifications": {
+        "Warranty": "idealistic 507",
+        "Material": "agreeable 165",
+        "Battery": "prime 824",
+        "Size": "vital 998"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-09-21T22:56:30.691Z",
+      "updatedAt": "2026-06-28T18:45:34.773Z"
+    },
+    {
+      "_id": "0c1598def71a4acd2ca20b99",
+      "title": "Handcrafted Air Freshener",
+      "brand": "Marks and Sons",
+      "category": "Automotive",
+      "subCategory": "Fresh",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/412/598/automotive?lock=41263",
+        "https://loremflickr.com/452/699/automotive?lock=11697",
+        "https://loremflickr.com/1098/1148/automotive?lock=11093",
+        "https://loremflickr.com/746/940/automotive?lock=72721"
+      ],
+      "price": {
+        "mrp": 51953,
+        "sellingPrice": 38445,
+        "discount": 26,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 862,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.7,
+        "totalRatings": 29
+      },
+      "specifications": {
+        "Warranty": "legal 893",
+        "Color": "sympathetic 597"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-04-30T09:19:31.163Z",
+      "updatedAt": "2026-06-28T23:28:11.267Z"
+    },
+    {
+      "_id": "06e210f6d5d12d5e208e9cc7",
+      "title": "Gorgeous Puzzle",
+      "brand": "Kuhlman, Gibson and Stehr",
+      "category": "Toys",
+      "subCategory": "Bronze",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/783/1069/toys?lock=56469",
+        "https://loremflickr.com/1070/781/toys?lock=71426",
+        "https://loremflickr.com/1147/426/toys?lock=1239"
+      ],
+      "price": {
+        "mrp": 75703,
+        "sellingPrice": 61319,
+        "discount": 19,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 237,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.8,
+        "totalRatings": 2602
+      },
+      "specifications": {
+        "Material": "hateful 124",
+        "Color": "bountiful 495"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-08-13T03:08:39.793Z",
+      "updatedAt": "2026-06-28T10:18:54.601Z"
+    },
+    {
+      "_id": "8c9e4bae8ba892b01e8cbfcb",
+      "title": "Small Seat Cushion",
+      "brand": "Zboncak, Hettinger and Hartmann",
+      "category": "Automotive",
+      "subCategory": "Bronze",
+      "description": "The Football Is Good For Training And Recreational Purposes",
+      "images": [
+        "https://loremflickr.com/852/601/automotive?lock=90359",
+        "https://loremflickr.com/477/438/automotive?lock=68302"
+      ],
+      "price": {
+        "mrp": 107488,
+        "sellingPrice": 98889,
+        "discount": 8,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 670,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.3,
+        "totalRatings": 1853
+      },
+      "specifications": {
+        "Color": "wrathful 919",
+        "Size": "upbeat 374",
+        "Material": "wise 324",
+        "Battery": "jagged 353"
+      },
+      "variants": [],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-06-05T06:13:18.838Z",
+      "updatedAt": "2026-06-29T04:41:24.693Z"
+    },
+    {
+      "_id": "6f502f0deadf80aa8ba30e9c",
+      "title": "Generic Pliers",
+      "brand": "O'Hara - Williamson",
+      "category": "Tools",
+      "subCategory": "Bronze",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/959/442/tool?lock=41372"
+      ],
+      "price": {
+        "mrp": 167027,
+        "sellingPrice": 73492,
+        "discount": 56,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 221,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.2,
+        "totalRatings": 1361
+      },
+      "specifications": {
+        "Color": "subtle 919",
+        "Material": "academic 565",
+        "Warranty": "peaceful 652"
+      },
+      "variants": [],
+      "tags": [
+        "exclusive",
+        "limited"
+      ],
+      "createdAt": "2025-07-22T14:53:09.179Z",
+      "updatedAt": "2026-06-29T07:57:30.383Z"
+    },
+    {
+      "_id": "60cfd306dc7533ba77d5b3fa",
+      "title": "Oriental Laptop",
+      "brand": "Ward - Koch",
+      "category": "Electronics",
+      "subCategory": "Cotton",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/420/668/electronics?lock=11851",
+        "https://loremflickr.com/809/501/electronics?lock=27858"
+      ],
+      "price": {
+        "mrp": 135734,
+        "sellingPrice": 115374,
+        "discount": 15,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 637,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.6,
+        "totalRatings": 3048
+      },
+      "specifications": {
+        "Battery": "squiggly 400",
+        "Color": "red 271"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "new"
+      ],
+      "createdAt": "2026-06-12T13:02:48.165Z",
+      "updatedAt": "2026-06-29T02:04:43.937Z"
+    },
+    {
+      "_id": "4d34cc3e1a9c98ffceff4aaa",
+      "title": "Handcrafted Vitamin Pack",
+      "brand": "Franecki Group",
+      "category": "Health",
+      "subCategory": "Fresh",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/1062/469/medicine?lock=32750",
+        "https://loremflickr.com/634/999/medicine?lock=69800",
+        "https://loremflickr.com/1030/1056/medicine?lock=44030",
+        "https://loremflickr.com/1094/902/medicine?lock=92916"
+      ],
+      "price": {
+        "mrp": 145812,
+        "sellingPrice": 135605,
+        "discount": 7,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 357,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.7,
+        "totalRatings": 3820
+      },
+      "specifications": {
+        "Size": "puzzled 994",
+        "Battery": "nutritious 323",
+        "Dimensions": "glass 384"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "new"
+      ],
+      "createdAt": "2026-06-15T21:44:27.147Z",
+      "updatedAt": "2026-06-28T18:47:40.795Z"
+    },
+    {
+      "_id": "f6fa83dcb30e0a73359099f6",
+      "title": "Sleek Tent",
+      "brand": "Morissette - Gleason",
+      "category": "Outdoors",
+      "subCategory": "Frozen",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/1183/767/outdoors?lock=84736"
+      ],
+      "price": {
+        "mrp": 30078,
+        "sellingPrice": 12031,
+        "discount": 60,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 825,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.6,
+        "totalRatings": 1559
+      },
+      "specifications": {
+        "Processor": "active 627",
+        "Material": "charming 724",
+        "Warranty": "cute 217",
+        "Dimensions": "incompatible 341"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-04-28T12:12:37.590Z",
+      "updatedAt": "2026-06-29T09:37:11.148Z"
+    },
+    {
+      "_id": "00789007bcffaac8c9e46617",
+      "title": "Practical Notebook",
+      "brand": "Howe - Turcotte",
+      "category": "Books",
+      "subCategory": "Metal",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/1108/763/books?lock=17005"
+      ],
+      "price": {
+        "mrp": 158379,
+        "sellingPrice": 80773,
+        "discount": 49,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 967,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.9,
+        "totalRatings": 4588
+      },
+      "specifications": {
+        "Battery": "polite 996",
+        "Color": "jealous 886",
+        "Warranty": "icky 422"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2026-04-14T06:38:19.058Z",
+      "updatedAt": "2026-06-29T05:25:31.865Z"
+    },
+    {
+      "_id": "b423fd00babe84e39db272f7",
+      "title": "Tasty Loafers",
+      "brand": "Jacobson, Padberg and Walsh",
+      "category": "Footwear",
+      "subCategory": "Steel",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/762/1142/shoe?lock=35138"
+      ],
+      "price": {
+        "mrp": 30605,
+        "sellingPrice": 27851,
+        "discount": 9,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 113,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.5,
+        "totalRatings": 3880
+      },
+      "specifications": {
+        "Warranty": "serpentine 623",
+        "Processor": "firm 290",
+        "Material": "rectangular 737",
+        "Size": "jam-packed 664"
+      },
+      "variants": [],
+      "tags": [
+        "trending",
+        "limited"
+      ],
+      "createdAt": "2025-10-19T19:15:09.558Z",
+      "updatedAt": "2026-06-28T16:46:35.610Z"
+    },
+    {
+      "_id": "21cdd2bdf0cfed25fad5ccb5",
+      "title": "Handcrafted Hand Sanitizer",
+      "brand": "Beahan, Cassin and McGlynn",
+      "category": "Health",
+      "subCategory": "Concrete",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/727/1190/medicine?lock=26931"
+      ],
+      "price": {
+        "mrp": 53376,
+        "sellingPrice": 32559,
+        "discount": 39,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 446,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 5,
+        "totalRatings": 647
+      },
+      "specifications": {
+        "Dimensions": "wide 917",
+        "Weight": "occasional 222",
+        "Size": "impish 892",
+        "Material": "unconscious 733"
+      },
+      "variants": [],
+      "tags": [
+        "sale",
+        "trending",
+        "exclusive"
+      ],
+      "createdAt": "2026-01-20T06:09:25.116Z",
+      "updatedAt": "2026-06-28T19:23:49.492Z"
+    },
+    {
+      "_id": "989fdaa8c4da785ae16b79e9",
+      "title": "Rustic Garden Gloves",
+      "brand": "Schroeder - Ruecker",
+      "category": "Garden",
+      "subCategory": "Plastic",
+      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
+      "images": [
+        "https://loremflickr.com/473/1183/gardening?lock=47353",
+        "https://loremflickr.com/1002/1189/gardening?lock=25786"
+      ],
+      "price": {
+        "mrp": 133897,
+        "sellingPrice": 91050,
+        "discount": 32,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 384,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.3,
+        "totalRatings": 696
+      },
+      "specifications": {
+        "Battery": "lasting 509",
+        "Dimensions": "reckless 933",
+        "Color": "astonishing 471"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-11-11T04:15:43.179Z",
+      "updatedAt": "2026-06-29T07:21:25.231Z"
+    },
+    {
+      "_id": "a7de77bbb92ff6d8814aae71",
+      "title": "Gorgeous Thermometer",
+      "brand": "Barrows LLC",
+      "category": "Health",
+      "subCategory": "Metal",
+      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
+      "images": [
+        "https://loremflickr.com/907/549/medicine?lock=3085",
+        "https://loremflickr.com/1107/1035/medicine?lock=10984"
+      ],
+      "price": {
+        "mrp": 159535,
+        "sellingPrice": 86149,
+        "discount": 46,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 47,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.1,
+        "totalRatings": 4442
+      },
+      "specifications": {
+        "Warranty": "growing 446",
+        "Weight": "sympathetic 109"
+      },
+      "variants": [],
+      "tags": [
+        "exclusive",
+        "limited",
+        "sale"
+      ],
+      "createdAt": "2026-01-01T19:42:41.459Z",
+      "updatedAt": "2026-06-29T07:17:31.272Z"
+    },
+    {
+      "_id": "be8550167c4e68d806cae133",
+      "title": "Tasty Lantern",
+      "brand": "West and Sons",
+      "category": "Outdoors",
+      "subCategory": "Plastic",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/710/766/outdoors?lock=14250",
+        "https://loremflickr.com/887/941/outdoors?lock=78818"
+      ],
+      "price": {
+        "mrp": 99920,
+        "sellingPrice": 88929,
+        "discount": 11,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 534,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.2,
+        "totalRatings": 1512
+      },
+      "specifications": {
+        "Size": "profuse 262",
+        "Material": "rowdy 838"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "bestseller"
+      ],
+      "createdAt": "2025-08-07T07:02:15.048Z",
+      "updatedAt": "2026-06-28T18:15:09.201Z"
+    },
+    {
+      "_id": "ababdf8dd81db9edfe578e68",
+      "title": "Electronic Building Blocks",
+      "brand": "Kutch LLC",
+      "category": "Toys",
+      "subCategory": "Cotton",
+      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
+      "images": [
+        "https://loremflickr.com/1185/546/toys?lock=74701",
+        "https://loremflickr.com/1102/1056/toys?lock=29719"
+      ],
+      "price": {
+        "mrp": 53149,
+        "sellingPrice": 26575,
+        "discount": 50,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 910,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.9,
+        "totalRatings": 115
+      },
+      "specifications": {
+        "Color": "vicious 343",
+        "Size": "right 774"
+      },
+      "variants": [],
+      "tags": [
+        "new",
+        "sale",
+        "bestseller"
+      ],
+      "createdAt": "2025-11-25T05:44:39.714Z",
+      "updatedAt": "2026-06-28T17:40:01.215Z"
+    },
+    {
+      "_id": "a90aaeeddd00a20c8de0a27d",
+      "title": "Generic Face Mask",
+      "brand": "Batz and Sons",
+      "category": "Health",
+      "subCategory": "Cotton",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/657/1115/medicine?lock=62007"
+      ],
+      "price": {
+        "mrp": 85984,
+        "sellingPrice": 61049,
+        "discount": 29,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 820,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.3,
+        "totalRatings": 4585
+      },
+      "specifications": {
+        "Processor": "plump 581",
+        "Battery": "remote 299"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-02-19T14:03:04.585Z",
+      "updatedAt": "2026-06-28T16:50:23.823Z"
+    },
+    {
+      "_id": "b77ff2f2a7d40a60df801329",
+      "title": "Handmade Plush Bear",
+      "brand": "Bogan Group",
+      "category": "Toys",
+      "subCategory": "Granite",
+      "description": "The Football Is Good For Training And Recreational Purposes",
+      "images": [
+        "https://loremflickr.com/1156/594/toys?lock=72566",
+        "https://loremflickr.com/646/1182/toys?lock=7882",
+        "https://loremflickr.com/923/982/toys?lock=14583",
+        "https://loremflickr.com/582/839/toys?lock=60629"
+      ],
+      "price": {
+        "mrp": 113355,
+        "sellingPrice": 103153,
+        "discount": 9,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 43,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.9,
+        "totalRatings": 3800
+      },
+      "specifications": {
+        "Dimensions": "illustrious 881",
+        "Material": "rundown 458",
+        "Processor": "disastrous 470",
+        "Warranty": "aware 698"
+      },
+      "variants": [],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-06-21T18:20:58.258Z",
+      "updatedAt": "2026-06-29T08:46:01.311Z"
+    },
+    {
+      "_id": "fdcd6e4b188cfc9f13a1c7e7",
+      "title": "Fantastic Backpack",
+      "brand": "Kuhlman, Rempel and Stiedemann",
+      "category": "Outdoors",
+      "subCategory": "Granite",
+      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
+      "images": [
+        "https://loremflickr.com/1059/556/outdoors?lock=54236",
+        "https://loremflickr.com/974/1019/outdoors?lock=80656"
+      ],
+      "price": {
+        "mrp": 32836,
+        "sellingPrice": 31523,
+        "discount": 4,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 798,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.4,
+        "totalRatings": 4071
+      },
+      "specifications": {
+        "Weight": "fair 363",
+        "Material": "satisfied 879",
+        "Warranty": "envious 638",
+        "Dimensions": "awkward 826"
+      },
+      "variants": [],
+      "tags": [
+        "exclusive",
+        "bestseller",
+        "limited"
+      ],
+      "createdAt": "2025-09-27T15:14:55.238Z",
+      "updatedAt": "2026-06-28T18:55:44.705Z"
+    },
+    {
+      "_id": "7a7f16e734817b18d7cd4f4d",
+      "title": "Rustic Floor Mat",
+      "brand": "Schmidt, Gulgowski and Larkin",
+      "category": "Automotive",
+      "subCategory": "Steel",
+      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
+      "images": [
+        "https://loremflickr.com/747/1195/automotive?lock=82109",
+        "https://loremflickr.com/856/454/automotive?lock=27724",
+        "https://loremflickr.com/871/1120/automotive?lock=20290"
+      ],
+      "price": {
+        "mrp": 184959,
+        "sellingPrice": 73984,
+        "discount": 60,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 36,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.1,
+        "totalRatings": 4072
+      },
+      "specifications": {
+        "Battery": "knobby 107",
+        "Material": "embellished 778"
+      },
+      "variants": [],
+      "tags": [
+        "sale",
+        "exclusive"
+      ],
+      "createdAt": "2026-06-21T06:13:27.260Z",
+      "updatedAt": "2026-06-28T12:47:20.378Z"
+    },
+    {
+      "_id": "bee16a0c88badc6cbbe27cfe",
+      "title": "Elegant Air Freshener",
+      "brand": "Graham, Mayer and Swift",
+      "category": "Automotive",
+      "subCategory": "Wooden",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/407/519/automotive?lock=33212",
+        "https://loremflickr.com/971/701/automotive?lock=97686",
+        "https://loremflickr.com/880/976/automotive?lock=72899"
+      ],
+      "price": {
+        "mrp": 97575,
+        "sellingPrice": 43909,
+        "discount": 55,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 517,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.9,
+        "totalRatings": 2172
+      },
+      "specifications": {
+        "Battery": "cute 125",
+        "Processor": "stained 755",
+        "Dimensions": "arid 295"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-02-14T15:44:57.298Z",
+      "updatedAt": "2026-06-28T14:21:40.186Z"
+    },
+    {
+      "_id": "723c8aeac4a065dfc2afbc84",
+      "title": "Rustic Backpack",
+      "brand": "Rau LLC",
+      "category": "Outdoors",
+      "subCategory": "Concrete",
+      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
+      "images": [
+        "https://loremflickr.com/1044/1109/outdoors?lock=99340",
+        "https://loremflickr.com/1041/1158/outdoors?lock=85384"
+      ],
+      "price": {
+        "mrp": 86130,
+        "sellingPrice": 40481,
+        "discount": 53,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 113,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.2,
+        "totalRatings": 133
+      },
+      "specifications": {
+        "Dimensions": "corrupt 443",
+        "Color": "ironclad 918"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-10-16T15:00:32.088Z",
+      "updatedAt": "2026-06-29T09:26:03.331Z"
+    },
+    {
+      "_id": "8550b65aed8daef300ffcd21",
+      "title": "Licensed Plush Bear",
+      "brand": "Aufderhar, Huels and Prohaska",
+      "category": "Toys",
+      "subCategory": "Plastic",
+      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
+      "images": [
+        "https://loremflickr.com/1133/809/toys?lock=13443",
+        "https://loremflickr.com/842/1152/toys?lock=22997"
+      ],
+      "price": {
+        "mrp": 89267,
+        "sellingPrice": 77662,
+        "discount": 13,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 153,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.3,
+        "totalRatings": 927
+      },
+      "specifications": {
+        "Processor": "uncommon 579",
+        "Size": "similar 369",
+        "Dimensions": "experienced 402"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller"
+      ],
+      "createdAt": "2026-05-17T23:42:07.243Z",
+      "updatedAt": "2026-06-28T21:03:07.699Z"
+    },
+    {
+      "_id": "6ccfeacca5df5884a50bac55",
+      "title": "Bespoke Lantern",
+      "brand": "Davis Inc",
+      "category": "Outdoors",
+      "subCategory": "Frozen",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
+      "images": [
+        "https://loremflickr.com/755/1017/outdoors?lock=46578"
+      ],
+      "price": {
+        "mrp": 166429,
+        "sellingPrice": 151450,
+        "discount": 9,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 158,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.1,
+        "totalRatings": 862
+      },
+      "specifications": {
+        "Dimensions": "grounded 836",
+        "Battery": "compassionate 417",
+        "Weight": "wordy 189"
+      },
+      "variants": [],
+      "tags": [
+        "limited",
+        "sale",
+        "bestseller"
+      ],
+      "createdAt": "2026-01-03T22:53:36.570Z",
+      "updatedAt": "2026-06-28T23:57:22.165Z"
+    },
+    {
+      "_id": "0cfb2bdd77e19c1f07f4b2ad",
+      "title": "Intelligent Drill",
+      "brand": "Williamson Group",
+      "category": "Tools",
+      "subCategory": "Wooden",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/1132/422/tool?lock=7924"
+      ],
+      "price": {
+        "mrp": 54748,
+        "sellingPrice": 33396,
+        "discount": 39,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 433,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.2,
+        "totalRatings": 3628
+      },
+      "specifications": {
+        "Weight": "intelligent 627",
+        "Dimensions": "lined 166"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-04-24T18:58:40.813Z",
+      "updatedAt": "2026-06-28T21:51:30.519Z"
+    },
+    {
+      "_id": "61c5304ccd5aa65bcda0f32c",
+      "title": "Oriental Watering Can",
+      "brand": "Murazik - Brekke",
+      "category": "Garden",
+      "subCategory": "Rubber",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/760/792/gardening?lock=12514"
+      ],
+      "price": {
+        "mrp": 181742,
+        "sellingPrice": 134489,
+        "discount": 26,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 493,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.8,
+        "totalRatings": 1729
+      },
+      "specifications": {
+        "Dimensions": "piercing 350",
+        "Processor": "glaring 183",
+        "Material": "complete 706"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-07-05T13:17:32.066Z",
+      "updatedAt": "2026-06-28T23:41:37.719Z"
+    },
+    {
+      "_id": "525b485d57b9f2cf4bb31aec",
+      "title": "Handmade Watering Can",
+      "brand": "Lynch Inc",
+      "category": "Garden",
+      "subCategory": "Fresh",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/596/628/gardening?lock=32938",
+        "https://loremflickr.com/601/473/gardening?lock=52134",
+        "https://loremflickr.com/1132/947/gardening?lock=36066"
+      ],
+      "price": {
+        "mrp": 11538,
+        "sellingPrice": 6577,
+        "discount": 43,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 987,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.6,
+        "totalRatings": 4537
+      },
+      "specifications": {
+        "Color": "dearest 857",
+        "Warranty": "dead 966"
+      },
+      "variants": [],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-06-16T06:42:23.276Z",
+      "updatedAt": "2026-06-29T01:10:38.663Z"
+    },
+    {
+      "_id": "1ca0bfddaafaee715a3b213d",
+      "title": "Handcrafted Vitamin Pack",
+      "brand": "Marquardt, Becker and Raynor",
+      "category": "Health",
+      "subCategory": "Wooden",
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "images": [
+        "https://loremflickr.com/1095/680/medicine?lock=3850",
+        "https://loremflickr.com/740/885/medicine?lock=94854"
+      ],
+      "price": {
+        "mrp": 21639,
+        "sellingPrice": 11252,
+        "discount": 48,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 997,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1,
+        "totalRatings": 2216
+      },
+      "specifications": {
+        "Color": "equal 482",
+        "Size": "leafy 122",
+        "Warranty": "growling 533",
+        "Dimensions": "crafty 511"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "limited"
+      ],
+      "createdAt": "2026-05-25T09:02:31.743Z",
+      "updatedAt": "2026-06-29T08:43:18.502Z"
+    },
+    {
+      "_id": "adadecc4dba685bd8b6cf0de",
+      "title": "Modern Cookbook",
+      "brand": "Stracke - Corwin",
+      "category": "Books",
+      "subCategory": "Metal",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/485/528/books?lock=4371",
+        "https://loremflickr.com/611/1087/books?lock=67063",
+        "https://loremflickr.com/915/1029/books?lock=53944"
+      ],
+      "price": {
+        "mrp": 30176,
+        "sellingPrice": 16295,
+        "discount": 46,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 850,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3,
+        "totalRatings": 2172
+      },
+      "specifications": {
+        "Size": "crisp 415",
+        "Weight": "frosty 660",
+        "Processor": "decent 605"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-08-15T18:31:18.669Z",
+      "updatedAt": "2026-06-28T17:04:43.834Z"
+    },
+    {
+      "_id": "df532fcb0bf8eadfb0fef049",
+      "title": "Practical Earrings",
+      "brand": "Robel - Sanford",
+      "category": "Jewellery",
+      "subCategory": "Steel",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/574/971/jewellery?lock=73186",
+        "https://loremflickr.com/874/575/jewellery?lock=13121"
+      ],
+      "price": {
+        "mrp": 110760,
+        "sellingPrice": 47627,
+        "discount": 57,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 273,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.1,
+        "totalRatings": 3679
+      },
+      "specifications": {
+        "Material": "vague 855",
+        "Color": "cute 148"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "exclusive",
+        "new"
+      ],
+      "createdAt": "2025-10-10T19:16:24.189Z",
+      "updatedAt": "2026-06-29T04:35:01.034Z"
+    },
+    {
+      "_id": "fcaf86aa42a3cad83214e1db",
+      "title": "Generic Heels",
+      "brand": "Schowalter - Hane",
+      "category": "Footwear",
+      "subCategory": "Rubber",
+      "description": "The Apollotech B340 is an affordable wireless mouse with reliable connectivity, 12 months battery life and modern design",
+      "images": [
+        "https://loremflickr.com/442/427/shoe?lock=69707",
+        "https://loremflickr.com/538/527/shoe?lock=34068"
+      ],
+      "price": {
+        "mrp": 172118,
+        "sellingPrice": 163512,
+        "discount": 5,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 925,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.3,
+        "totalRatings": 356
+      },
+      "specifications": {
+        "Material": "abandoned 656",
+        "Warranty": "both 831",
+        "Weight": "honest 307"
+      },
+      "variants": [],
+      "tags": [
+        "trending",
+        "limited"
+      ],
+      "createdAt": "2026-05-05T23:21:28.311Z",
+      "updatedAt": "2026-06-28T16:00:09.836Z"
+    },
+    {
+      "_id": "ceb5c7288584e5f3e1a48cce",
+      "title": "Ergonomic Sneakers",
+      "brand": "Heller - Daugherty",
+      "category": "Footwear",
+      "subCategory": "Fresh",
+      "description": "The slim & simple Maple Gaming Keyboard from Dev Byte comes with a sleek body and 7- Color RGB LED Back-lighting for smart functionality",
+      "images": [
+        "https://loremflickr.com/832/1150/shoe?lock=44190",
+        "https://loremflickr.com/982/904/shoe?lock=77089"
+      ],
+      "price": {
+        "mrp": 14235,
+        "sellingPrice": 7402,
+        "discount": 48,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 498,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.5,
+        "totalRatings": 4837
+      },
+      "specifications": {
+        "Battery": "concerned 745",
+        "Color": "only 280",
+        "Weight": "sleepy 957",
+        "Dimensions": "adored 809"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "trending"
+      ],
+      "createdAt": "2026-05-22T20:37:58.154Z",
+      "updatedAt": "2026-06-29T04:04:11.461Z"
+    },
+    {
+      "_id": "bcb4a8f17fb3fb1a17848dc8",
+      "title": "Licensed Novel",
+      "brand": "Gusikowski - Jacobs",
+      "category": "Books",
+      "subCategory": "Fresh",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/1085/746/books?lock=29433",
+        "https://loremflickr.com/579/641/books?lock=73784",
+        "https://loremflickr.com/690/595/books?lock=94979"
+      ],
+      "price": {
+        "mrp": 87743,
+        "sellingPrice": 39484,
+        "discount": 55,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 96,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3,
+        "totalRatings": 4382
+      },
+      "specifications": {
+        "Size": "long 157",
+        "Processor": "legitimate 202",
+        "Warranty": "showy 778"
+      },
+      "variants": [],
+      "tags": [
+        "new",
+        "sale"
+      ],
+      "createdAt": "2026-06-21T17:44:42.452Z",
+      "updatedAt": "2026-06-28T17:51:26.328Z"
+    },
+    {
+      "_id": "6c4c5f779d0fde1de9214ef1",
+      "title": "Unbranded Air Freshener",
+      "brand": "Langosh, Nicolas and Senger",
+      "category": "Automotive",
+      "subCategory": "Wooden",
+      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
+      "images": [
+        "https://loremflickr.com/1187/1098/automotive?lock=76949"
+      ],
+      "price": {
+        "mrp": 75996,
+        "sellingPrice": 50917,
+        "discount": 33,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 689,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.2,
+        "totalRatings": 2134
+      },
+      "specifications": {
+        "Weight": "spry 625",
+        "Battery": "clumsy 451",
+        "Size": "favorable 465",
+        "Processor": "relieved 921"
+      },
+      "variants": [],
+      "tags": [
+        "sale"
+      ],
+      "createdAt": "2025-11-15T03:16:42.686Z",
+      "updatedAt": "2026-06-28T21:42:50.542Z"
+    },
+    {
+      "_id": "c404d0685721b3566cc545e7",
+      "title": "Ergonomic Plant Pot",
+      "brand": "White, Turcotte and Auer",
+      "category": "Garden",
+      "subCategory": "Cotton",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/587/402/gardening?lock=25357",
+        "https://loremflickr.com/821/518/gardening?lock=84964",
+        "https://loremflickr.com/1109/644/gardening?lock=29516"
+      ],
+      "price": {
+        "mrp": 76962,
+        "sellingPrice": 32324,
+        "discount": 58,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 316,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 5,
+        "totalRatings": 4274
+      },
+      "specifications": {
+        "Material": "weepy 182",
+        "Battery": "hidden 408",
+        "Dimensions": "growing 868"
+      },
+      "variants": [],
+      "tags": [
+        "sale",
+        "limited"
+      ],
+      "createdAt": "2026-05-09T17:06:21.237Z",
+      "updatedAt": "2026-06-29T07:09:41.505Z"
+    },
+    {
+      "_id": "c8326d3aa2dfbcdbfbbd488b",
+      "title": "Handmade Pill Organizer",
+      "brand": "Hintz, Stokes and Runolfsdottir",
+      "category": "Health",
+      "subCategory": "Metal",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/1194/1063/medicine?lock=54526",
+        "https://loremflickr.com/681/942/medicine?lock=29634",
+        "https://loremflickr.com/499/706/medicine?lock=55363"
+      ],
+      "price": {
+        "mrp": 194741,
+        "sellingPrice": 161635,
+        "discount": 17,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 702,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.2,
+        "totalRatings": 2487
+      },
+      "specifications": {
+        "Processor": "gorgeous 956",
+        "Warranty": "meager 746",
+        "Dimensions": "detailed 215"
+      },
+      "variants": [],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-05-02T19:36:45.635Z",
+      "updatedAt": "2026-06-29T05:30:46.928Z"
+    },
+    {
+      "_id": "d5243aed202f5c89c63e5cf0",
+      "title": "Rustic Air Freshener",
+      "brand": "Hickle - Dach",
+      "category": "Automotive",
+      "subCategory": "Wooden",
+      "description": "Boston's most advanced compression wear technology increases muscle oxygenation, stabilizes active muscles",
+      "images": [
+        "https://loremflickr.com/908/1051/automotive?lock=73064",
+        "https://loremflickr.com/1121/447/automotive?lock=47937"
+      ],
+      "price": {
+        "mrp": 170518,
+        "sellingPrice": 112542,
+        "discount": 34,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 301,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.5,
+        "totalRatings": 3963
+      },
+      "specifications": {
+        "Dimensions": "round 946",
+        "Material": "rusty 397",
+        "Weight": "old 479",
+        "Warranty": "vivacious 478"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller",
+        "exclusive",
+        "sale"
+      ],
+      "createdAt": "2025-11-06T02:37:51.858Z",
+      "updatedAt": "2026-06-29T07:36:41.527Z"
+    },
+    {
+      "_id": "048eb14dc642ed3d5a97080b",
+      "title": "Sleek Dash Cam",
+      "brand": "Mohr, Schumm and Douglas",
+      "category": "Automotive",
+      "subCategory": "Wooden",
+      "description": "The beautiful range of Apple Naturalé that has an exciting mix of natural ingredients. With the Goodness of 100% Natural Ingredients",
+      "images": [
+        "https://loremflickr.com/557/613/automotive?lock=9952",
+        "https://loremflickr.com/660/918/automotive?lock=26046"
+      ],
+      "price": {
+        "mrp": 183752,
+        "sellingPrice": 176402,
+        "discount": 4,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 71,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.5,
+        "totalRatings": 4661
+      },
+      "specifications": {
+        "Battery": "joyous 636",
+        "Processor": "self-assured 730",
+        "Material": "complicated 973"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2026-01-19T06:54:03.411Z",
+      "updatedAt": "2026-06-29T03:33:39.274Z"
+    },
+    {
+      "_id": "c3cf69276c08940c7fccb37e",
+      "title": "Electronic Pendant",
+      "brand": "Howe - Keebler",
+      "category": "Jewellery",
+      "subCategory": "Wooden",
+      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
+      "images": [
+        "https://loremflickr.com/897/1114/jewellery?lock=30830"
+      ],
+      "price": {
+        "mrp": 158587,
+        "sellingPrice": 152244,
+        "discount": 4,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 207,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.5,
+        "totalRatings": 1395
+      },
+      "specifications": {
+        "Dimensions": "repulsive 854",
+        "Color": "female 139",
+        "Material": "grizzled 696",
+        "Processor": "lanky 421"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2026-04-03T01:31:28.806Z",
+      "updatedAt": "2026-06-29T02:29:50.954Z"
+    },
+    {
+      "_id": "c88b61af2d60dc7a09e09093",
+      "title": "Awesome Dash Cam",
+      "brand": "Wolff, Kling and Kertzmann",
+      "category": "Automotive",
+      "subCategory": "Fresh",
+      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
+      "images": [
+        "https://loremflickr.com/797/419/automotive?lock=47465",
+        "https://loremflickr.com/697/974/automotive?lock=27430",
+        "https://loremflickr.com/1156/876/automotive?lock=86542",
+        "https://loremflickr.com/961/946/automotive?lock=63073"
+      ],
+      "price": {
+        "mrp": 138083,
+        "sellingPrice": 113228,
+        "discount": 18,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 790,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4.7,
+        "totalRatings": 994
+      },
+      "specifications": {
+        "Weight": "creative 761",
+        "Dimensions": "humongous 720",
+        "Material": "prudent 898"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller"
+      ],
+      "createdAt": "2025-12-21T07:40:26.021Z",
+      "updatedAt": "2026-06-28T10:48:36.248Z"
+    },
+    {
+      "_id": "f1aec8a8f85690ddaacde366",
+      "title": "Bespoke Hammer",
+      "brand": "Kovacek, Ward and Purdy",
+      "category": "Tools",
+      "subCategory": "Bronze",
+      "description": "The Football Is Good For Training And Recreational Purposes",
+      "images": [
+        "https://loremflickr.com/982/442/tool?lock=54177",
+        "https://loremflickr.com/755/448/tool?lock=35660",
+        "https://loremflickr.com/1032/723/tool?lock=36176"
+      ],
+      "price": {
+        "mrp": 119191,
+        "sellingPrice": 48868,
+        "discount": 59,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 381,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.9,
+        "totalRatings": 4972
+      },
+      "specifications": {
+        "Processor": "astonishing 274",
+        "Battery": "everlasting 675",
+        "Weight": "esteemed 269",
+        "Warranty": "negligible 380"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2025-07-05T21:21:54.631Z",
+      "updatedAt": "2026-06-28T12:27:13.946Z"
+    },
+    {
+      "_id": "a86a65b3dc2ad9ca7e7ad7de",
+      "title": "Unbranded Building Blocks",
+      "brand": "Watsica Group",
+      "category": "Toys",
+      "subCategory": "Metal",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
+      "images": [
+        "https://loremflickr.com/483/481/toys?lock=21329",
+        "https://loremflickr.com/1198/1149/toys?lock=90105"
+      ],
+      "price": {
+        "mrp": 117040,
+        "sellingPrice": 99484,
+        "discount": 15,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 161,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 0.7,
+        "totalRatings": 268
+      },
+      "specifications": {
+        "Battery": "sandy 393",
+        "Size": "thunderous 371",
+        "Processor": "hopeful 987"
+      },
+      "variants": [],
+      "tags": [
+        "new",
+        "exclusive"
+      ],
+      "createdAt": "2026-03-03T00:21:15.167Z",
+      "updatedAt": "2026-06-28T17:19:08.299Z"
+    },
+    {
+      "_id": "b0bff34ac9d9cf9bbdbc636a",
+      "title": "Generic Dash Cam",
+      "brand": "Fahey Group",
+      "category": "Automotive",
+      "subCategory": "Steel",
+      "description": "Ergonomic executive chair upholstered in bonded black leather and PVC padded seat and back for all-day comfort and support",
+      "images": [
+        "https://loremflickr.com/1107/874/automotive?lock=18596",
+        "https://loremflickr.com/533/711/automotive?lock=14240",
+        "https://loremflickr.com/469/520/automotive?lock=1878",
+        "https://loremflickr.com/1063/835/automotive?lock=92688"
+      ],
+      "price": {
+        "mrp": 50179,
+        "sellingPrice": 24588,
+        "discount": 51,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 690,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 4,
+        "totalRatings": 2549
+      },
+      "specifications": {
+        "Material": "wet 629",
+        "Size": "these 449",
+        "Warranty": "offbeat 274",
+        "Weight": "silent 327"
+      },
+      "variants": [],
+      "tags": [
+        "bestseller"
+      ],
+      "createdAt": "2026-03-26T17:39:18.260Z",
+      "updatedAt": "2026-06-28T21:26:52.928Z"
+    },
+    {
+      "_id": "1cb6bdb6cabcda5b95886ebe",
+      "title": "Modern Lantern",
+      "brand": "Kuhlman - Daniel",
+      "category": "Outdoors",
+      "subCategory": "Cotton",
+      "description": "New ABC 13 9370, 13.3, 5th Gen CoreA5-8250U, 8GB RAM, 256GB SSD, power UHD Graphics, OS 10 Home, OS Office A & J 2016",
+      "images": [
+        "https://loremflickr.com/567/996/outdoors?lock=3971",
+        "https://loremflickr.com/1076/564/outdoors?lock=86712",
+        "https://loremflickr.com/517/558/outdoors?lock=87716",
+        "https://loremflickr.com/952/897/outdoors?lock=88904"
+      ],
+      "price": {
+        "mrp": 197231,
+        "sellingPrice": 173563,
+        "discount": 12,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 552,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2,
+        "totalRatings": 1571
+      },
+      "specifications": {
+        "Material": "watery 681",
+        "Dimensions": "bad 155"
+      },
+      "variants": [],
+      "tags": [
+        "limited"
+      ],
+      "createdAt": "2025-06-30T06:26:03.320Z",
+      "updatedAt": "2026-06-29T01:54:52.396Z"
+    },
+    {
+      "_id": "5ba4fb2e4a3db6d028e9446a",
+      "title": "Gorgeous Garden Gloves",
+      "brand": "Jacobs - Wiegand",
+      "category": "Garden",
+      "subCategory": "Cotton",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/958/498/gardening?lock=39169",
+        "https://loremflickr.com/1010/627/gardening?lock=25817",
+        "https://loremflickr.com/774/949/gardening?lock=14502",
+        "https://loremflickr.com/670/884/gardening?lock=97516"
+      ],
+      "price": {
+        "mrp": 127213,
+        "sellingPrice": 101770,
+        "discount": 20,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 16,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.2,
+        "totalRatings": 864
+      },
+      "specifications": {
+        "Battery": "delirious 771",
+        "Processor": "international 103",
+        "Color": "marvelous 714",
+        "Dimensions": "keen 487"
+      },
+      "variants": [],
+      "tags": [
+        "new"
+      ],
+      "createdAt": "2026-02-04T06:33:52.485Z",
+      "updatedAt": "2026-06-28T18:00:35.415Z"
+    },
+    {
+      "_id": "21daedc2230922ab0bd355ca",
+      "title": "Tasty Drill",
+      "brand": "Toy, McKenzie and Kihn",
+      "category": "Tools",
+      "subCategory": "Fresh",
+      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
+      "images": [
+        "https://loremflickr.com/1072/1035/tool?lock=80324",
+        "https://loremflickr.com/716/742/tool?lock=36741",
+        "https://loremflickr.com/526/894/tool?lock=79964"
+      ],
+      "price": {
+        "mrp": 102226,
+        "sellingPrice": 58269,
+        "discount": 43,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 471,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3,
+        "totalRatings": 3140
+      },
+      "specifications": {
+        "Color": "babyish 152",
+        "Warranty": "unselfish 247"
+      },
+      "variants": [],
+      "tags": [
+        "new"
+      ],
+      "createdAt": "2026-01-19T10:01:00.972Z",
+      "updatedAt": "2026-06-29T07:46:30.184Z"
+    },
+    {
+      "_id": "9f219cd8c30ef9fed8ac3bcb",
+      "title": "Ergonomic Pendant",
+      "brand": "Frami Inc",
+      "category": "Jewellery",
+      "subCategory": "Soft",
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "images": [
+        "https://loremflickr.com/820/575/jewellery?lock=29143",
+        "https://loremflickr.com/407/879/jewellery?lock=78356"
+      ],
+      "price": {
+        "mrp": 126957,
+        "sellingPrice": 69826,
+        "discount": 45,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 568,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 2.6,
+        "totalRatings": 2164
+      },
+      "specifications": {
+        "Battery": "hospitable 803",
+        "Weight": "svelte 857"
+      },
+      "variants": [],
+      "tags": [
+        "sale",
+        "bestseller"
+      ],
+      "createdAt": "2025-11-13T13:19:32.199Z",
+      "updatedAt": "2026-06-28T13:20:04.849Z"
+    },
+    {
+      "_id": "4b2eeec85b65bd2a69edcd5f",
+      "title": "Tasty Backpack",
+      "brand": "Renner, Kulas and Hahn",
+      "category": "Outdoors",
+      "subCategory": "Steel",
+      "description": "New range of formal shirts are designed keeping you in mind. With fits and styling that will make you stand apart",
+      "images": [
+        "https://loremflickr.com/1147/959/outdoors?lock=59351",
+        "https://loremflickr.com/416/682/outdoors?lock=12700"
+      ],
+      "price": {
+        "mrp": 22053,
+        "sellingPrice": 21171,
+        "discount": 4,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 290,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.9,
+        "totalRatings": 4011
+      },
+      "specifications": {
+        "Size": "chilly 112",
+        "Material": "utter 493"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-10-22T03:53:52.012Z",
+      "updatedAt": "2026-06-29T00:09:59.684Z"
+    },
+    {
+      "_id": "eca39826f1ebef7c087c7211",
+      "title": "Licensed Novel",
+      "brand": "Nader, Hoppe and Jaskolski",
+      "category": "Books",
+      "subCategory": "Plastic",
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
+      "images": [
+        "https://loremflickr.com/1054/440/books?lock=67529",
+        "https://loremflickr.com/623/1175/books?lock=92510",
+        "https://loremflickr.com/749/509/books?lock=57855",
+        "https://loremflickr.com/512/712/books?lock=45890"
+      ],
+      "price": {
+        "mrp": 160728,
+        "sellingPrice": 91615,
+        "discount": 43,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 370,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 3.2,
+        "totalRatings": 3840
+      },
+      "specifications": {
+        "Warranty": "critical 512",
+        "Processor": "clever 655",
+        "Material": "lasting 480"
+      },
+      "variants": [],
+      "tags": [],
+      "createdAt": "2025-08-26T18:37:31.483Z",
+      "updatedAt": "2026-06-29T05:53:54.380Z"
+    },
+    {
+      "_id": "bff9924c85bfae63bd4cedbf",
+      "title": "Awesome Backpack",
+      "brand": "Bailey LLC",
+      "category": "Outdoors",
+      "subCategory": "Metal",
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "images": [
+        "https://loremflickr.com/1088/621/outdoors?lock=85159"
+      ],
+      "price": {
+        "mrp": 5123,
+        "sellingPrice": 4047,
+        "discount": 21,
+        "currency": "INR"
+      },
+      "stock": {
+        "quantity": 470,
+        "inStock": true
+      },
+      "ratings": {
+        "average": 1.7,
+        "totalRatings": 4096
+      },
+      "specifications": {
+        "Battery": "delirious 603",
+        "Dimensions": "thorny 567",
+        "Color": "formal 559"
+      },
+      "variants": [],
+      "tags": [
+        "new",
+        "exclusive"
+      ],
+      "createdAt": "2026-03-23T00:00:15.890Z",
+      "updatedAt": "2026-06-29T09:31:02.571Z"
     }
   ]
 }

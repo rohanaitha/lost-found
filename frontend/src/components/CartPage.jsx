@@ -39,10 +39,19 @@ export default function CartPage() {
                   key={it.id}
                   className="bg-black/80 p-4 rounded-lg border border-white/10 flex items-center justify-between"
                 >
-                  <div>
-                    <div className="font-medium text-white">{it.title}</div>
-                    <div className="text-sm text-gray-300">
-                      ${it.price.toFixed(2)}
+                  <div className="flex items-center gap-3">
+                    {it.image && (
+                      <img
+                        src={it.image}
+                        alt={it.title}
+                        className="w-14 h-14 object-cover rounded"
+                      />
+                    )}
+                    <div>
+                      <div className="font-medium text-white">{it.title}</div>
+                      <div className="text-sm text-gray-300">
+                        ₹{it.price.toFixed(2)}
+                      </div>
                     </div>
                   </div>
                   <div className="flex items-center gap-3">
@@ -56,7 +65,7 @@ export default function CartPage() {
                       className="w-20 p-1 rounded bg-black/70 text-white border border-white/10"
                     />
                     <div className="font-bold text-yellow-300">
-                      ${(it.price * it.qty).toFixed(2)}
+                      ₹{(it.price * it.qty).toFixed(2)}
                     </div>
                     <button
                       onClick={() => removeFromCart(it.id)}
@@ -70,7 +79,7 @@ export default function CartPage() {
 
               <div className="flex items-center justify-between bg-black/80 p-4 rounded-lg border border-white/10">
                 <div className="font-bold text-white">
-                  Total: ${total.toFixed(2)}
+                  Total: ₹{total.toFixed(2)}
                 </div>
                 <div className="flex items-center gap-2">
                   <button

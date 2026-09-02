@@ -15,6 +15,7 @@ const app = express();
 const corsOptions = {
   origin: [
     "http://localhost:5173",
+    "http://localhost:5174",
     "https://lost-found-hnh6kt1g5-rohanaithas-projects.vercel.app",
     "https://lost-found-one-omega.vercel.app",
   ],

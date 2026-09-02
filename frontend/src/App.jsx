@@ -31,10 +31,12 @@ import CartPage from "./components/CartPage";
 import Notification from "./components/Notification";
 import ChatPage from "./components/ChatPage";
 import Inbox from "./components/Inbox";
+import LandingPage from "./components/LandingPage";
 function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/" element={<LandingPage />} />
         <Route path="/register" element={<Login />} />
         <Route path="/home" element={<Home />} />
         <Route path="/login" element={<SignIn />} />

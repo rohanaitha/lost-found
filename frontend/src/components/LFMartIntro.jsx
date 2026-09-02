@@ -13,7 +13,7 @@ export default function LFMartIntro() {
 
   return (
     <div className="relative h-screen w-full bg-gradient-to-b from-black via-gray-900 to-black overflow-hidden flex flex-col justify-center items-center text-center">
-      {/* ✨ Floating Particles Background */}
+      {/*  Floating Particles Background */}
       <div className="absolute inset-0 overflow-hidden">
         {[...Array(40)].map((_, i) => (
           <motion.div
@@ -39,7 +39,7 @@ export default function LFMartIntro() {
         ))}
       </div>
 
-      {/* 🔥 Title Animation */}
+      {/*  Title Animation */}
       <motion.h1
         className="text-6xl md:text-8xl font-extrabold text-transparent bg-clip-text bg-gradient-to-b from-gray-100 to-gray-400 drop-shadow-[0_0_20px_rgba(255,255,255,0.2)]"
         initial={{ y: -300, opacity: 0, scale: 0.8 }}
@@ -49,7 +49,7 @@ export default function LFMartIntro() {
         L&F MART
       </motion.h1>
 
-      {/* 💥 Tagline Animation */}
+      {/*  Tagline Animation */}
       <motion.p
         className="mt-6 text-xl md:text-2xl text-gray-300 font-light italic tracking-wide drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]"
         initial={{ y: 300, opacity: 0 }}
@@ -59,7 +59,7 @@ export default function LFMartIntro() {
         turning kindness into currency
       </motion.p>
 
-      {/* ⚡ Glowing Pulse Effect */}
+      {/*  Glowing Pulse Effect */}
       <motion.div
         className="absolute w-96 h-96 bg-gradient-to-r from-gray-700 to-gray-900 rounded-full blur-3xl opacity-20"
         animate={{
